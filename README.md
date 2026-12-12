@@ -1,0 +1,20 @@
+# Murcia Football Atlas
+
+Interactive static website covering the 101 teams in the supplied Murcia 2026/27 football directory. Includes 80 first teams and 21 reserve teams. All original directory fields are retained in the data.
+
+## Run locally
+
+Serve this directory over HTTP so the page can load `clubs.json`. Run `python3 -m http.server 8080` in this directory and open `http://localhost:8080`. Opening `index.html` as a local file will not load the club directory.
+
+## Host on a server
+
+Copy `index.html`, `clubs.json`, and the `vendor` folder into the same directory on any static web root (Nginx, Apache, GitHub Pages or another static host). No build step, database, API key or backend required. The page loads club records from `clubs.json`. Leaflet 1.9.4 and Leaflet.markercluster 1.5.3 are stored in `vendor`, and the map uses OpenStreetMap raster tiles. Map tiles need an internet connection. Club details remain available if the map fails to load, as long as `clubs.json` is served with the page. For substantial public traffic, use a suitable tile provider and comply with its terms; see https://operations.osmfoundation.org/policies/tiles/.
+
+## Data and limitations
+
+- `clubs.json`: editable club directory including coordinates and source URLs. Edit this file to update clubs and divisions; the page reads it on load.
+- `index.html`: static site in English and Spanish. Division filters and the map legend are built from the levels in `clubs.json`. A legend row filters that division. A link can open one club (`#club=2`) or one division (`#level=5`). The GeoJSON button downloads the clubs currently visible on the map.
+- `vendor`: Leaflet and Leaflet.markercluster, so the map libraries load with the site.
+- Stadium pins are used only when a published coordinate is on record. Other pins are approximate localities, including some grounds outside a club's home locality, and many are not independently verified. Several teams can share one ground; clustered pins separate at high zoom. The map search link is a search query, not a verified navigation endpoint.
+- Addresses are stored when a published source was found. Grounds without that source have no street address. Websites and notes are kept only when they were in the original directory. Only senior men's teams from that directory are included.
+- Season snapshot: 2026/27, based on the spreadsheet prepared 12 December 2026. No automatic updates or geocoding requests.
