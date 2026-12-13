@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit clubs · Murcia Football Atlas</title>
+<style>
+:root{--ink:#17291f;--muted:#607169;--paper:#f5f6ef;--line:#dce1d7;--green:#204d3c;--red:#952c43}
+*{box-sizing:border-box}[hidden]{display:none !important}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+button,input,select,textarea{font:inherit}
+button,select{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #cc9b52;outline-offset:2px}
+a{color:#205d4b}
+header{background:#173d30;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap}
+header a{color:#d5eadc}
+h1{font-size:22px;margin:2px 0;letter-spacing:-.4px}
+.lede{margin:0;color:#c6dbcd;font-size:13px;max-width:62ch}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{border:1px solid #ccd6ce;border-radius:7px;padding:8px 11px;background:#fff;color:var(--ink);font-weight:650}
+button.primary{background:var(--green);color:#fff;border-color:var(--green)}
+button.warn{color:var(--red);border-color:#e4c4cb}
+button.file{position:relative;overflow:hidden}
+button.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.banner{margin:0;padding:10px 18px;background:#fff6e4;border-bottom:1px solid #ead7b0;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.banner p{margin:0}
+.layout{display:grid;grid-template-columns:320px minmax(0,1fr);height:calc(100dvh - 92px);min-height:480px}
+.listpane{background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+.listhead{padding:12px;border-bottom:1px solid var(--line)}
+.listhead input{width:100%;padding:9px 10px;border:1px solid #cbd4cb;border-radius:7px}
+#count{display:block;margin-top:8px;color:var(--muted);font-size:12px}
+#list{overflow:auto;flex:1}
+.club{width:100%;text-align:left;border:0;border-bottom:1px solid #edf0ea;border-radius:0;background:#fff;padding:10px 12px;font-weight:500}
+.club small{display:block;color:var(--muted);font-weight:450;margin-top:2px}
+.club.active{background:#edf4ee;box-shadow:inset 4px 0 var(--green)}
+form{overflow:auto;padding:16px 18px 28px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;color:var(--muted)}
+label.wide{grid-column:1 / -1}
+input,select,textarea{width:100%;padding:8px 10px;border:1px solid #cbd4cb;border-radius:7px;color:var(--ink);background:#fff;font-weight:450}
+textarea{min-height:72px;resize:vertical}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.msg{margin:10px 0 0;font-size:13px}
+.msg.error{color:var(--red)}
+.msg.warn{color:#8a5a12}
+.status{margin:0 0 12px;color:var(--muted)}
+.empty{padding:16px;color:var(--muted)}
+@media(max-width:800px){
+  .layout{display:flex;flex-direction:column;height:auto}
+  .listpane{border-right:0;border-bottom:1px solid var(--line);max-height:42dvh}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <a href="index.html">Back to the map</a>
+    <h1>Edit clubs</h1>
+    <p class="lede">Add, change, or remove clubs here. Download clubs.json and replace the file beside the map. This page keeps a copy in the browser and does not publish it on its own.</p>
+  </div>
+  <div class="tools">
+    <button type="button" id="add">New club</button>
+    <button type="button" class="primary" id="download">Download clubs.json</button>
+    <button type="button" class="file">Import JSON<input id="import" type="file" accept="application/json,.json"></button>
+  </div>
+</header>
+<div id="banner" class="banner" hidden>
+  <p id="bannerText">This browser has edits that are not in clubs.json yet.</p>
+  <button type="button" id="discard">Discard browser edits</button>
+</div>
+<div class="layout">
+  <aside class="listpane">
+    <div class="listhead">
+      <input id="search" type="search" placeholder="Find a club" aria-label="Find a club">
+      <span id="count"></span>
+    </div>
+    <div id="list"></div>
+  </aside>
+  <form id="form" autocomplete="off">
+    <p class="status" id="status">Loading clubs…</p>
+    <div class="grid">
+      <label>Name<input id="f-name" required></label>
+      <label>Team type
+        <select id="f-teamType">
+          <option>First team</option>
+          <option>Reserve B</option>
+          <option>Reserve C</option>
+          <option>Reserve D</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+      <label id="otherWrap" class="wide" hidden>Other team type<input id="f-teamOther" placeholder="Reserve E"></label>
+      <label>Division<input id="f-division" list="divisions" required></label>
+      <label>Level<input id="f-level" type="number" min="1" max="20" step="1" required></label>
+      <label>Group<input id="f-group"></label>
+      <label>City / locality<input id="f-city" required></label>
+      <label>Municipality<input id="f-municipality" required></label>
+      <label class="wide">Home ground<input id="f-stadium"></label>
+      <label class="wide">Address<input id="f-address"></label>
+      <label>Website<input id="f-website" type="url" placeholder="https://"></label>
+      <label>Pin
+        <select id="f-precision">
+          <option value="locality">Approximate locality</option>
+          <option value="stadium">Published stadium coordinate</option>
+        </select>
+      </label>
+      <label>Latitude<input id="f-lat" inputmode="decimal" required></label>
+      <label>Longitude<input id="f-lon" inputmode="decimal" required></label>
+      <label>Pin locality<input id="f-pinLocality" placeholder="Defaults to the city"></label>
+      <label>Id<input id="f-id" readonly></label>
+      <label class="wide">Notes<textarea id="f-notes"></textarea></label>
+      <label class="wide">Competition source<input id="f-competitionSource" type="url" placeholder="https://"></label>
+      <label class="wide">Supporting source<input id="f-supportingSource" type="url" placeholder="https://"></label>
+      <label class="wide">Address source<input id="f-addressSource" type="url" placeholder="https://"></label>
+      <label class="wide">Coordinate source<input id="f-coordinateSource" type="url" placeholder="https://"></label>
+      <label class="wide">Map search link<input id="f-mapSearch" type="url" placeholder="https://"></label>
+    </div>
+    <p class="msg warn" id="pinWarn" hidden>A stadium pin needs the page that published the coordinates. Use an approximate locality until that source is on record.</p>
+    <p class="msg error" id="formError" hidden></p>
+    <div class="actions">
+      <button type="submit" class="primary" id="save">Save club</button>
+      <button type="button" id="searchLink">Fill search link</button>
+      <button type="button" id="duplicate">Duplicate</button>
+      <button type="button" class="warn" id="remove">Delete</button>
+      <a id="view" href="index.html">View on map</a>
+    </div>
+  </form>
+</div>
+<datalist id="divisions"></datalist>
+<script>
+'use strict';
+const ORDER=['name','division','level','group','city','municipality','teamType','stadium','address','website','notes','competitionSource','supportingSource','addressSource','mapSearch','id','pinLocality','precision','coordinateSource','lat','lon'];
+const DRAFT='mfa-editor-draft';
+const KNOWN=['First team','Reserve B','Reserve C','Reserve D'];
+const $=id=>document.getElementById(id);
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let fileClubs=[], clubs=[], selected=null, creating=false, ready=false, formDirty=false;
+
+function blank(v){const s=String(v??'').trim();return s?s:null}
+function num(v){const n=Number(String(v).trim());return Number.isFinite(n)?n:NaN}
+function normalize(c){
+  const out={};
+  for(const k of ORDER) out[k]=c[k]??null;
+  out.level=Number(c.level);
+  out.id=Number(c.id);
+  out.lat=Number(c.lat);
+  out.lon=Number(c.lon);
+  out.precision=c.precision==='stadium'?'stadium':'locality';
+  for(const k of ORDER) if(out[k]==='') out[k]=null;
+  return out;
+}
+function same(a,b){return JSON.stringify(a)===JSON.stringify(b)}
+function nextId(){return clubs.reduce((m,c)=>Math.max(m,Number(c.id)||0),0)+1}
+function persist(){localStorage.setItem(DRAFT,JSON.stringify(clubs))}
+function showBanner(){$('banner').hidden=same(clubs,fileClubs)}
+
+function readTeam(){
+  const v=$('f-teamType').value;
+  return v==='other'?$('f-teamOther').value.trim():v;
+}
+function fillForm(c){
+  $('f-name').value=c?.name||'';
+  const type=c?.teamType||'First team';
+  if(KNOWN.includes(type)){$('f-teamType').value=type;$('f-teamOther').value=''}
+  else{$('f-teamType').value='other';$('f-teamOther').value=type}
+  $('otherWrap').hidden=$('f-teamType').value!=='other';
+  $('f-division').value=c?.division||'';
+  $('f-level').value=c?.level??'';
+  $('f-group').value=c?.group||'';
+  $('f-city').value=c?.city||'';
+  $('f-municipality').value=c?.municipality||'';
+  $('f-stadium').value=c?.stadium||'';
+  $('f-address').value=c?.address||'';
+  $('f-website').value=c?.website||'';
+  $('f-precision').value=c?.precision==='stadium'?'stadium':'locality';
+  $('f-lat').value=c&&c.lat!=null&&c.lat!==''?c.lat:'';
+  $('f-lon').value=c&&c.lon!=null&&c.lon!==''?c.lon:'';
+  $('f-pinLocality').value=c?.pinLocality||'';
+  $('f-id').value=c?.id??'';
+  $('f-notes').value=c?.notes||'';
+  $('f-competitionSource').value=c?.competitionSource||'';
+  $('f-supportingSource').value=c?.supportingSource||'';
+  $('f-addressSource').value=c?.addressSource||'';
+  $('f-coordinateSource').value=c?.coordinateSource||'';
+  $('f-mapSearch').value=c?.mapSearch||'';
+  $('view').href=c?.id?`index.html#club=${encodeURIComponent(c.id)}`:'index.html';
+  $('status').textContent=creating?'New club, not in the list until you save.':(c?`${c.name} · id ${c.id}`:'Select a club, or add one.');
+  pinWarn();
+  $('formError').hidden=true;
+  formDirty=false;
+}
+function pinWarn(){$('pinWarn').hidden=!($('f-precision').value==='stadium'&&!$('f-coordinateSource').value.trim())}
+function validUrl(v){if(!v)return true;try{const u=new URL(v);return u.protocol==='http:'||u.protocol==='https:'}catch{return false}}
+function collect(){
+  const team=readTeam();
+  const lat=num($('f-lat').value), lon=num($('f-lon').value), level=num($('f-level').value);
+  const errors=[];
+  if(!$('f-name').value.trim()) errors.push('A club needs a name.');
+  if(!team) errors.push('Choose a team type.');
+  if(!$('f-division').value.trim()) errors.push('A club needs a division.');
+  if(!Number.isInteger(level)||level<1) errors.push('Level must be a whole number.');
+  if(!$('f-city').value.trim()||!$('f-municipality').value.trim()) errors.push('City and municipality are required.');
+  if(!Number.isFinite(lat)||!Number.isFinite(lon)) errors.push('Latitude and longitude must be numbers.');
+  else if(lat<-90||lat>90||lon<-180||lon>180) errors.push('Latitude or longitude is out of range.');
+  const urls=[['Website',$('f-website').value],['Competition source',$('f-competitionSource').value],['Supporting source',$('f-supportingSource').value],['Address source',$('f-addressSource').value],['Coordinate source',$('f-coordinateSource').value],['Map search link',$('f-mapSearch').value]];
+  for(const [label,value] of urls) if(value.trim()&&!validUrl(value.trim())) errors.push(`${label} must be an http or https link.`);
+  const precision=$('f-precision').value==='stadium'?'stadium':'locality';
+  if(precision==='stadium'&&!$('f-coordinateSource').value.trim()) errors.push('Add the coordinate source, or mark the pin as an approximate locality.');
+  const id=Number($('f-id').value);
+  if(!Number.isInteger(id)||id<1) errors.push('Id must be a positive whole number.');
+  if(clubs.some(c=>c.id===id&&c.id!==selected)) errors.push('That id is already used.');
+  if(errors.length) return {errors};
+  const city=$('f-city').value.trim();
+  return {club:normalize({
+    name:$('f-name').value.trim(), division:$('f-division').value.trim(), level, group:blank($('f-group').value),
+    city, municipality:$('f-municipality').value.trim(), teamType:team, stadium:blank($('f-stadium').value),
+    address:blank($('f-address').value), website:blank($('f-website').value), notes:blank($('f-notes').value),
+    competitionSource:blank($('f-competitionSource').value), supportingSource:blank($('f-supportingSource').value),
+    addressSource:blank($('f-addressSource').value), mapSearch:blank($('f-mapSearch').value), id,
+    pinLocality:blank($('f-pinLocality').value)||city, precision, coordinateSource:blank($('f-coordinateSource').value), lat, lon
+  })};
+}
+function showError(errors){
+  const el=$('formError');
+  el.hidden=false;
+  el.textContent=errors.join(' ');
+}
+function divisions(){
+  const list=$('divisions');
+  list.replaceChildren();
+  for(const name of [...new Set(clubs.map(c=>c.division).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'))){
+    const o=document.createElement('option');
+    o.value=name;
+    list.appendChild(o);
+  }
+}
+function render(){
+  const q=norm($('search').value.trim());
+  const rows=clubs.filter(c=>!q||norm([c.name,c.city,c.municipality,c.stadium,c.division].join(' ')).includes(q));
+  $('count').textContent=`${rows.length} / ${clubs.length}`;
+  const list=$('list');
+  list.replaceChildren();
+  if(!rows.length){
+    const p=document.createElement('p');
+    p.className='empty';
+    p.textContent=clubs.length?'No clubs match that search.':'No clubs yet.';
+    list.appendChild(p);
+    return;
+  }
+  for(const c of rows){
+    const b=document.createElement('button');
+    b.type='button';
+    b.className='club'+(c.id===selected?' active':'');
+    b.dataset.id=c.id;
+    const strong=document.createElement('strong');
+    strong.textContent=c.name||'Untitled';
+    const small=document.createElement('small');
+    small.textContent=`${c.city||'—'} · L${c.level} · ${c.division||'—'}`;
+    b.append(strong, small);
+    b.onclick=()=>openClub(c.id);
+    list.appendChild(b);
+  }
+  divisions();
+  showBanner();
+}
+function dirtyGuard(){return !formDirty||confirm('Discard unsaved changes to this club?')}
+function openClub(id){
+  if(id===selected&&!creating) return;
+  if(!dirtyGuard()) return;
+  creating=false;
+  selected=id;
+  fillForm(clubs.find(c=>c.id===id));
+  render();
+}
+function startNew(){
+  if(!dirtyGuard()) return;
+  creating=true;
+  selected=null;
+  fillForm({id:nextId(), teamType:'First team', precision:'locality', level:8});
+  render();
+  $('f-name').focus();
+}
+$('form').onsubmit=e=>{
+  e.preventDefault();
+  if(!ready) return;
+  const result=collect();
+  if(result.errors){showError(result.errors);return}
+  if(creating) clubs.push(result.club);
+  else{
+    const i=clubs.findIndex(c=>c.id===selected);
+    if(i<0){showError(['That club is no longer in the list.']);return}
+    clubs[i]=result.club;
+  }
+  creating=false;
+  selected=result.club.id;
+  persist();
+  fillForm(result.club);
+  render();
+  $('status').textContent=`Saved ${result.club.name} in this browser. Download clubs.json to publish it.`;
+};
+$('add').onclick=()=>{if(ready) startNew()};
+$('form').addEventListener('input',()=>{formDirty=true});
+$('form').addEventListener('change',()=>{formDirty=true});
+$('duplicate').onclick=()=>{
+  if(!ready||creating||selected==null||!dirtyGuard()) return;
+  const src=clubs.find(c=>c.id===selected);
+  if(!src) return;
+  const copy=normalize({...src, id:nextId(), name:src.name+' (copy)'});
+  clubs.push(copy);
+  creating=false;
+  selected=copy.id;
+  persist();
+  fillForm(copy);
+  render();
+  $('f-name').focus();
+};
+$('remove').onclick=()=>{
+  if(!ready) return;
+  if(creating){creating=false;selected=null;fillForm(null);render();return}
+  const c=clubs.find(x=>x.id===selected);
+  if(!c) return;
+  if(!confirm(`Delete ${c.name}?${formDirty?' Unsaved changes will be discarded.':''} Download clubs.json afterwards to publish the change.`)) return;
+  clubs=clubs.filter(x=>x.id!==c.id);
+  selected=null;
+  persist();
+  fillForm(null);
+  render();
+};
+$('searchLink').onclick=()=>{
+  const q=[$('f-stadium').value.trim(), $('f-city').value.trim(), 'Región de Murcia', 'España'].filter(Boolean).join(', ');
+  if(!q) return;
+  $('f-mapSearch').value='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+  formDirty=true;
+};
+$('f-teamType').onchange=()=>{$('otherWrap').hidden=$('f-teamType').value!=='other'};
+$('f-precision').onchange=pinWarn;
+$('f-coordinateSource').oninput=pinWarn;
+$('f-division').onchange=()=>{
+  const name=$('f-division').value.trim();
+  const match=clubs.find(c=>c.division===name);
+  if(match) $('f-level').value=match.level;
+};
+$('search').oninput=render;
+$('download').onclick=()=>{
+  if(!ready) return;
+  if(!clubs.length && !confirm('This file has no clubs. Download it anyway?')) return;
+  const ordered=[...clubs].sort((a,b)=>a.id-b.id).map(normalize);
+  const blob=new Blob([JSON.stringify(ordered,null,2)+'\n'],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url; a.download='clubs.json'; a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+$('import').onchange=()=>{
+  const file=$('import').files[0];
+  $('import').value='';
+  if(!file) return;
+  file.text().then(text=>{
+    const data=JSON.parse(text);
+    if(!Array.isArray(data)) throw new Error('The file must be a list of clubs.');
+    const next=data.map(normalize);
+    if(next.some(c=>!c.name||!Number.isInteger(c.id))) throw new Error('Each club needs a name and a numeric id.');
+    if(!confirm(`Replace the ${clubs.length} clubs in the editor with ${next.length} clubs from ${file.name}?`)) return;
+    clubs=next;
+    creating=false;
+    selected=clubs[0]?.id??null;
+    persist();
+    fillForm(clubs[0]||null);
+    render();
+  }).catch(err=>{
+    $('formError').hidden=false;
+    $('formError').textContent=err.message||'That file could not be read.';
+  });
+};
+$('discard').onclick=()=>{
+  if(!confirm('Discard the edits stored in this browser and reload clubs.json?')) return;
+  localStorage.removeItem(DRAFT);
+  clubs=fileClubs.map(normalize);
+  creating=false;
+  selected=clubs[0]?.id??null;
+  fillForm(clubs[0]||null);
+  render();
+};
+
+fetch('clubs.json').then(r=>{if(!r.ok) throw new Error('clubs.json HTTP '+r.status);return r.json()}).then(data=>{
+  if(!Array.isArray(data)) throw new Error('clubs.json must be a list.');
+  fileClubs=data.map(normalize);
+  clubs=fileClubs.map(c=>({...c}));
+  const raw=localStorage.getItem(DRAFT);
+  if(raw){
+    try{
+      const draft=JSON.parse(raw);
+      if(Array.isArray(draft)&&!same(draft.map(normalize),fileClubs)) clubs=draft.map(normalize);
+    }catch{localStorage.removeItem(DRAFT)}
+  }
+  ready=true;
+  selected=clubs[0]?.id??null;
+  fillForm(clubs[0]||null);
+  render();
+}).catch(err=>{
+  $('status').textContent=err.message||'Club directory could not load.';
+  $('count').textContent='Directory unavailable';
+});
+</script>
+</body>
+</html>

@@ -8,12 +8,13 @@ Serve this directory over HTTP so the page can load `clubs.json`. Run `python3 -
 
 ## Host on a server
 
-Copy `index.html`, `clubs.json`, and the `vendor` folder into the same directory on any static web root (Nginx, Apache, GitHub Pages or another static host). No build step, database, API key or backend required. The page loads club records from `clubs.json`. Leaflet 1.9.4 and Leaflet.markercluster 1.5.3 are stored in `vendor`, and the map uses OpenStreetMap raster tiles. Map tiles need an internet connection. Club details remain available if the map fails to load, as long as `clubs.json` is served with the page. For substantial public traffic, use a suitable tile provider and comply with its terms; see https://operations.osmfoundation.org/policies/tiles/.
+Copy `index.html`, `editor.html`, `clubs.json`, and the `vendor` folder into the same directory on any static web root (Nginx, Apache, GitHub Pages or another static host). No build step, database, API key or backend required. The page loads club records from `clubs.json`. Leaflet 1.9.4 and Leaflet.markercluster 1.5.3 are stored in `vendor`, and the map uses OpenStreetMap raster tiles. Map tiles need an internet connection. Club details remain available if the map fails to load, as long as `clubs.json` is served with the page. For substantial public traffic, use a suitable tile provider and comply with its terms; see https://operations.osmfoundation.org/policies/tiles/.
 
 ## Data and limitations
 
-- `clubs.json`: editable club directory including coordinates and source URLs. Edit this file to update clubs and divisions; the page reads it on load.
-- `index.html`: static site in English and Spanish. Division filters and the map legend are built from the levels in `clubs.json`. A legend row filters that division. A link can open one club (`#club=2`) or one division (`#level=5`). The GeoJSON button downloads the clubs currently visible on the map.
+- `clubs.json`: club directory, including coordinates and source URLs. The map reads this file on load.
+- `editor.html`: add, change, duplicate, or delete clubs in the browser, then download `clubs.json` and replace the file here. The editor keeps unsaved work in the browser and does not change the published file by itself. It is not linked from the map. Open it at `http://localhost:8080/editor.html`.
+- `index.html`: static site in English and Spanish. Division filters and the map legend are built from the levels in `clubs.json`. A legend row filters that division. A link can open one club (`#club=2`) or one division (`#level=5`).
 - `vendor`: Leaflet and Leaflet.markercluster, so the map libraries load with the site.
 - Stadium pins are used only when a published coordinate is on record. Other pins are approximate localities, including some grounds outside a club's home locality, and many are not independently verified. Several teams can share one ground; clustered pins separate at high zoom. The map search link is a search query, not a verified navigation endpoint.
 - Addresses are stored when a published source was found. Grounds without that source have no street address. Websites and notes are kept only when they were in the original directory. Only senior men's teams from that directory are included.
