@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review OpenStreetMap matches · Murcia Football Atlas</title>
+<link rel="stylesheet" href="../vendor/leaflet/leaflet.css">
+<style>
+:root{--ink:#17291f;--muted:#607169;--paper:#f5f6ef;--line:#dce1d7;--green:#204d3c;--red:#952c43;--amber-bg:#fff6e4;--amber-line:#ead7b0}
+*{box-sizing:border-box}[hidden]{display:none !important}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);padding-bottom:120px}
+button{font:inherit;cursor:pointer;border:1px solid #ccd6ce;border-radius:7px;padding:7px 12px;background:#fff;color:var(--ink);font-weight:650}
+button:focus-visible,a:focus-visible{outline:3px solid #cc9b52;outline-offset:2px}
+a{color:#205d4b;text-underline-offset:3px}
+header{background:#173d30;color:#fff;padding:16px 24px}
+header a{color:#d5eadc}
+.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#b8d2bf}
+h1{font-size:24px;letter-spacing:-.5px;margin:2px 0 6px;font-weight:750}
+.lede{margin:0;color:#c6dbcd;font-size:13px;max-width:72ch}
+main{max-width:1180px;margin:0 auto;padding:18px 20px}
+.status{margin:0 0 14px;color:var(--muted)}
+.notice{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.notice code{background:#eef1ea;padding:1px 5px;border-radius:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card.accept{border-color:var(--green);box-shadow:inset 0 4px var(--green)}
+.card.skip{opacity:.62}
+.card-head{padding:14px 16px 8px}
+.card h2{font-size:16px;margin:0;letter-spacing:-.2px}
+.card h2 small{font-weight:500;color:var(--muted);font-size:13px}
+.clubs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{font-size:12px;background:#edf4ee;border-radius:999px;padding:2px 9px}
+.chip span{color:var(--muted)}
+.why{margin:0 16px 10px;padding:8px 11px;background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:8px;font-size:13px}
+.why p{margin:0}.why p+p{margin-top:4px}
+.map{height:230px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#e9ece4}
+.key{display:flex;gap:14px;padding:6px 16px 0;font-size:12px;color:var(--muted)}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:5px}
+.dot.new{background:var(--green);border:2px solid #fff;box-shadow:0 0 0 1px var(--green)}
+.dot.old{border:2px dashed var(--muted);background:rgba(96,113,105,.15)}
+dl{display:grid;grid-template-columns:118px 1fr;gap:4px 10px;margin:10px 16px 0;font-size:13px}
+dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 16px 0;font-size:13px}
+.decide{display:flex;gap:8px;padding:12px 16px 14px;margin-top:auto}
+.decide button[aria-pressed="true"].yes{background:var(--green);border-color:var(--green);color:#fff}
+.decide button[aria-pressed="true"].no{background:#f3e7ea;border-color:#e4c4cb;color:var(--red)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(23,41,31,.08);padding:10px 20px;z-index:1000}
+.bar-inner{max-width:1180px;margin:0 auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.tally{font-size:13px;color:var(--muted);flex:1 1 260px}
+.tally strong{color:var(--ink)}
+.cmd{flex:3 1 420px;display:flex;gap:8px;align-items:center}
+.cmd code{flex:1;font:12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:#eef1ea;border-radius:7px;padding:8px 10px;overflow-x:auto;white-space:nowrap}
+.cmd code.empty{color:var(--muted);font-family:inherit;white-space:normal}
+button.primary{background:var(--green);border-color:var(--green);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:600px){header{padding:14px 16px}main{padding:14px 12px}dl{grid-template-columns:96px 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Murcia Football Atlas · tools</div>
+  <h1>Review OpenStreetMap matches</h1>
+  <p class="lede">The geocoder found a possible location for these grounds but wasn't sure enough to use it. Look at each one on the map and mark it Accept or Skip. The command at the bottom then applies the ones you accepted. <a href="../index.html">Back to the map</a></p>
+</header>
+<main>
+  <p class="status" id="status">Loading…</p>
+  <div class="cards" id="cards"></div>
+</main>
+<div class="bar" id="bar" hidden>
+  <div class="bar-inner">
+    <div class="tally" id="tally"></div>
+    <div class="cmd"><code id="cmd"></code><button type="button" class="primary" id="copy">Copy</button></div>
+  </div>
+</div>
+<script src="../vendor/leaflet/leaflet.js"></script>
+<script>
+'use strict';
+const STORE = 'mfa-review';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+const safeUrl = u => { try { const x = new URL(u); return ['http:', 'https:'].includes(x.protocol) ? x.href : '' } catch { return '' } };
+const link = (url, label) => { const u = safeUrl(url); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : '' };
+let decisions = {};
+try { decisions = JSON.parse(localStorage.getItem(STORE)) || {} } catch { decisions = {} }
+let groups = [];
+
+function parseCSV(text) {
+  const rows = []; let row = [], field = '', quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"') { if (text[i + 1] === '"') { field += '"'; i++ } else quoted = false }
+      else field += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ',') { row.push(field); field = '' }
+    else if (ch === '\n') { row.push(field); rows.push(row); row = []; field = '' }
+    else if (ch !== '\r') field += ch;
+  }
+  if (field || row.length) { row.push(field); rows.push(row) }
+  const [head = [], ...body] = rows;
+  return body.filter(r => r.length > 1).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
+}
+
+// Plain-language reasons for the report's flags
+function reasons(g) {
+  const out = [];
+  if (g.kind === 'street') out.push('Only the street was found. The marker is the middle of that street, so accept it only if the ground is right next to the marker.');
+  for (const flag of g.flags) {
+    const far = /^far \(([\d.]+) km\)$/.exec(flag);
+    if (far) out.push(`It's ${far[1]} km from the current pin, which is unusually far.`);
+    else if (flag === 'name differs') out.push(`OpenStreetMap has a sports ground here, but its name, “${g.osmName}”, doesn't match “${g.ground}”.`);
+    else if (flag === 'unnamed in OSM') out.push('OpenStreetMap has a sports ground here, but it has no name to compare.');
+    else if (flag === 'not a football ground') out.push(`The name in OpenStreetMap, “${g.osmName}”, suggests a different kind of venue.`);
+    else if (flag === 'no OSM id') out.push('There is no OpenStreetMap object to link as the source.');
+  }
+  return out;
+}
+const KIND = {street: 'Street', ground: 'Sports ground', house: 'Address point'};
+
+function card(g) {
+  const lat = g.lat.toFixed(6), lon = g.lon.toFixed(6);
+  const address = g.osmAddress.split(', ').slice(0, 4).join(', ');
+  const clubAddress = [...new Set(g.clubs.map(c => c.address).filter(Boolean))].join(' · ');
+  const search = g.clubs.find(c => c.mapSearch)?.mapSearch || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(g.ground + ', ' + g.city)}`;
+  const state = decisions[g.key] || '';
+  const el = document.createElement('article');
+  el.className = 'card ' + state;
+  el.innerHTML = `
+    <div class="card-head">
+      <h2>${esc(g.ground)} <small>· ${esc(g.city)}</small></h2>
+      <div class="clubs">${g.clubs.map(c => `<span class="chip">${esc(c.name)} <span>#${c.id}</span></span>`).join('')}</div>
+    </div>
+    <div class="why">${reasons(g).map(r => `<p>${esc(r)}</p>`).join('')}</div>
+    <div class="map" role="img" aria-label="Map of the suggested location for ${esc(g.ground)}"></div>
+    <div class="key"><span><i class="dot new"></i>Suggested location</span><span><i class="dot old"></i>Current approximate pin</span></div>
+    <dl>
+      <dt>Suggestion</dt><dd>${esc(KIND[g.kind] || g.kind)}${g.osmName ? ': ' + esc(g.osmName) : ''}</dd>
+      <dt>OSM address</dt><dd>${esc(address || '—')}</dd>
+      <dt>Club's address</dt><dd>${esc(clubAddress || 'Not on record')}</dd>
+      <dt>Moves the pin</dt><dd>${esc(g.km)} km</dd>
+    </dl>
+    <div class="links">
+      ${link(g.osmLink, 'Suggestion in OpenStreetMap')}
+      ${link(`https://www.google.com/maps/@${lat},${lon},350m/data=!3m1!1e3`, 'Satellite view at the marker')}
+      ${link(search, 'Search the ground in Google Maps')}
+    </div>
+    <div class="decide">
+      <button type="button" class="yes" aria-pressed="${state === 'accept'}">Accept</button>
+      <button type="button" class="no" aria-pressed="${state === 'skip'}">Skip</button>
+    </div>`;
+  const set = value => {
+    if (decisions[g.key] === value) delete decisions[g.key]; else decisions[g.key] = value;
+    localStorage.setItem(STORE, JSON.stringify(decisions));
+    const now = decisions[g.key] || '';
+    el.className = 'card ' + now;
+    el.querySelector('.yes').setAttribute('aria-pressed', now === 'accept');
+    el.querySelector('.no').setAttribute('aria-pressed', now === 'skip');
+    updateBar();
+  };
+  el.querySelector('.yes').onclick = () => set('accept');
+  el.querySelector('.no').onclick = () => set('skip');
+  el._group = g;
+  return el;
+}
+
+function drawMap(el) {
+  const g = el._group, box = el.querySelector('.map');
+  if (!window.L) { box.textContent = 'Map library could not load.'; return }
+  const map = L.map(box, {scrollWheelZoom: false, maxZoom: 19}).setView([g.lat, g.lon], 16);
+  map.attributionControl.setPrefix(false);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  for (const c of g.clubs.slice(0, 1)) {
+    L.polyline([[c.lat, c.lon], [g.lat, g.lon]], {color: '#607169', weight: 1.5, dashArray: '4 5', opacity: .7}).addTo(map);
+    L.circleMarker([c.lat, c.lon], {radius: 8, color: '#607169', weight: 2, dashArray: '3 3', fillOpacity: .15}).bindTooltip('Current approximate pin').addTo(map);
+  }
+  L.circleMarker([g.lat, g.lon], {radius: 8, color: '#fff', weight: 2, fillColor: '#204d3c', fillOpacity: 1}).bindTooltip('Suggested location').addTo(map);
+}
+
+function updateBar() {
+  const accepted = groups.filter(g => decisions[g.key] === 'accept');
+  const skipped = groups.filter(g => decisions[g.key] === 'skip').length;
+  const ids = accepted.flatMap(g => g.clubs.map(c => c.id)).sort((a, b) => a - b);
+  const left = groups.length - accepted.length - skipped;
+  $('tally').innerHTML = `<strong>${accepted.length}</strong> accepted (${ids.length} club${ids.length === 1 ? '' : 's'}) · <strong>${skipped}</strong> skipped · <strong>${left}</strong> to check`;
+  const cmd = $('cmd');
+  if (ids.length) { cmd.textContent = `python3 tools/geocode_grounds.py --offline --write --accept ${ids.join(',')}`; cmd.className = '' }
+  else { cmd.textContent = 'Accept a match to build the command that applies it.'; cmd.className = 'empty' }
+  $('copy').disabled = !ids.length;
+}
+
+$('copy').onclick = async () => {
+  const text = $('cmd').textContent;
+  try { await navigator.clipboard.writeText(text) }
+  catch { const r = document.createRange(); r.selectNodeContents($('cmd')); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand('copy') }
+  $('copy').textContent = 'Copied'; setTimeout(() => { $('copy').textContent = 'Copy' }, 1500);
+};
+
+Promise.all([
+  fetch('../clubs.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('clubs.json HTTP ' + r.status); return r.json() }),
+  fetch('geocode-report.csv', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('report HTTP ' + r.status); return r.text() }),
+]).then(([clubs, csv]) => {
+  const byId = new Map(clubs.map(c => [String(c.id), c]));
+  const byKey = new Map();
+  for (const row of parseCSV(csv)) {
+    const club = byId.get(row.id);
+    // Skip rows that were not held back, or clubs that already have an exact pin
+    if (row.decision !== 'review' || !club || club.precision !== 'locality' || !row.lat || !row.lon) continue;
+    const key = `${row.osm_link || row.lat + ',' + row.lon}|${fold(row.ground)}`;
+    if (!byKey.has(key)) byKey.set(key, {
+      key, ground: row.ground || club.stadium || 'Unnamed ground', city: club.city, kind: row.kind,
+      flags: row.flags ? row.flags.split('; ') : [], osmName: row.osm_name, osmLink: row.osm_link,
+      osmAddress: row.osm_address, lat: Number(row.lat), lon: Number(row.lon), km: row.km_from_old_pin, clubs: [],
+    });
+    byKey.get(key).clubs.push(club);
+  }
+  groups = [...byKey.values()].sort((a, b) => a.city.localeCompare(b.city, 'es') || a.ground.localeCompare(b.ground, 'es'));
+  const clubCount = groups.reduce((n, g) => n + g.clubs.length, 0);
+  if (!groups.length) {
+    $('status').innerHTML = '';
+    $('cards').outerHTML = `<div class="notice">Nothing to review. Either every flagged match has been applied, or the report is missing: run <code>python3 tools/geocode_grounds.py</code> to create it.</div>`;
+    return;
+  }
+  $('status').textContent = `${groups.length} grounds to check, used by ${clubCount} clubs. Choices are saved in this browser.`;
+  const cards = $('cards');
+  const seen = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) { seen.unobserve(e.target); drawMap(e.target) }
+  }, {rootMargin: '300px'});
+  for (const g of groups) { const el = card(g); cards.appendChild(el); seen.observe(el) }
+  $('bar').hidden = false;
+  updateBar();
+}).catch(err => {
+  console.error(err);
+  $('status').innerHTML = '';
+  $('cards').outerHTML = `<div class="notice">The review data could not load (${esc(err.message)}). Serve the repository over HTTP: run <code>python3 -m http.server 8080</code> in the repository folder, then open <code>http://localhost:8080/tools/review.html</code>.</div>`;
+});
+</script>
+</body>
+</html>
