@@ -1,0 +1,1806 @@
+{
+ "https://nominatim.openstreetmap.org/search?q=Campo+de+F%C3%BAtbol+Universidad+de+Murcia%2C+Espinardo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campus+de+Espinardo%2C+30100+Murcia&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294444402,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 288954830,
+   "lat": "38.0202338",
+   "lon": "-1.1686676",
+   "category": "amenity",
+   "type": "university",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "amenity",
+   "name": "Campus de Espinardo",
+   "display_name": "Campus de Espinardo, Anillo Campus de Espinardo, Los Rectores, Casas de Cementerio de Nuestro Padre Jesus, El Puntal, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30100, España",
+   "boundingbox": [
+    "38.0123446",
+    "38.0281150",
+    "-1.1785160",
+    "-1.1654494"
+   ]
+  },
+  {
+   "place_id": 427335659,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 14158356534,
+   "lat": "38.0134689",
+   "lon": "-1.1737445",
+   "category": "leisure",
+   "type": "hackerspace",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "leisure",
+   "name": "Makers of Murcia - Taller",
+   "display_name": "Makers of Murcia - Taller, Anillo Campus de Espinardo, Casas de Cementerio de Nuestro Padre Jesus, El Puntal, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30100, España",
+   "boundingbox": [
+    "38.0134189",
+    "38.0135189",
+    "-1.1737945",
+    "-1.1736945"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=%C3%81ngel+Sornichero%2C+Alcantarilla&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Maestra+Dolores+Meseguer%2C+30820+Alcantarilla&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295625575,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 199403514,
+   "lat": "37.9744029",
+   "lon": "-1.2252814",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338584039063093,
+   "addresstype": "residential",
+   "name": "Calle Maestra Dolores Meseguer",
+   "display_name": "Calle Maestra Dolores Meseguer, Cañada Hermosa, Alcantarilla, Área Metropolitana de Murcia, Región de Murcia, 30820, España",
+   "boundingbox": [
+    "37.9736266",
+    "37.9759342",
+    "-1.2264102",
+    "-1.2247784"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Nicol%C3%A1s+de+las+Pe%C3%B1as%2C+Bullas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295894487,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 180362074,
+   "lat": "38.0450819",
+   "lon": "-1.6737685",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338454795147628,
+   "addresstype": "residential",
+   "name": "Avenida Nicolás de las Peñas",
+   "display_name": "Avenida Nicolás de las Peñas, El Llano de Bullas, Bullas, Noroeste, Región de Murcia, 30180, España",
+   "boundingbox": [
+    "38.0438028",
+    "38.0466519",
+    "-1.6746680",
+    "-1.6725077"
+   ]
+  },
+  {
+   "place_id": 295109012,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 180399112,
+   "lat": "38.0451312",
+   "lon": "-1.6749789",
+   "category": "leisure",
+   "type": "pitch",
+   "place_rank": 30,
+   "importance": 5.121461814293152e-05,
+   "addresstype": "leisure",
+   "name": "Campo de Fútbol Nicolás de Las Peñas",
+   "display_name": "Campo de Fútbol Nicolás de Las Peñas, Calle Alfonso Moya, El Llano de Bullas, Bullas, Noroeste, Región de Murcia, 30180, España",
+   "boundingbox": [
+    "38.0445868",
+    "38.0456654",
+    "-1.6756761",
+    "-1.6742818"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Playasol%2C+Puerto+de+Mazarr%C3%B3n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=El+Limonar%2C+Santomera&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Camino+Viejo+de+Orihuela+5%2C+30140+Santomera&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 291395341,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 43924394,
+   "lat": "38.0708651",
+   "lon": "-1.0478919",
+   "category": "highway",
+   "type": "unclassified",
+   "place_rank": 26,
+   "importance": 0.05338437705043103,
+   "addresstype": "unclassified",
+   "name": "Camino Viejo de Orihuela",
+   "display_name": "Camino Viejo de Orihuela, Santomera, Área Metropolitana de Murcia, Región de Murcia, 30140, España",
+   "boundingbox": [
+    "38.0671862",
+    "38.0744826",
+    "-1.0524080",
+    "-1.0433243"
+   ]
+  },
+  {
+   "place_id": 297423057,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 43924367,
+   "lat": "38.0662764",
+   "lon": "-1.0518167",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338437705043103,
+   "addresstype": "residential",
+   "name": "Camino Viejo de Orihuela",
+   "display_name": "Camino Viejo de Orihuela, Santomera, Área Metropolitana de Murcia, Región de Murcia, 30140, España",
+   "boundingbox": [
+    "38.0653931",
+    "38.0671862",
+    "-1.0524080",
+    "-1.0511865"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Juan+Cayuela%2C+Totana&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 293491824,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 331448284,
+   "lat": "37.7703328",
+   "lon": "-1.4922739",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338642786297395,
+   "addresstype": "residential",
+   "name": "Calle Juan Pedro Hernández Cayuela",
+   "display_name": "Calle Juan Pedro Hernández Cayuela, Totana, Mortí Bajo, Totana, Bajo Guadalentín, Región de Murcia, 30850, España",
+   "boundingbox": [
+    "37.7696739",
+    "37.7709875",
+    "-1.4927415",
+    "-1.4918001"
+   ]
+  },
+  {
+   "place_id": 295592485,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 769998302,
+   "lat": "37.7627516",
+   "lon": "-1.5011532",
+   "category": "leisure",
+   "type": "pitch",
+   "place_rank": 30,
+   "importance": 5.3094529640604524e-05,
+   "addresstype": "leisure",
+   "name": "Campo de Fútbol Juan Cayuela",
+   "display_name": "Campo de Fútbol Juan Cayuela, Calle Olímpico, Totana, Mortí Bajo, Totana, Bajo Guadalentín, Región de Murcia, 30850, España",
+   "boundingbox": [
+    "37.7621942",
+    "37.7633136",
+    "-1.5018127",
+    "-1.5004851"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Ol%C3%ADmpico%2C+30850+Totana&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295266273,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 122254993,
+   "lat": "37.7624486",
+   "lon": "-1.5002543",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338642786297395,
+   "addresstype": "residential",
+   "name": "Calle Olímpico",
+   "display_name": "Calle Olímpico, Totana, Mortí Bajo, Totana, Bajo Guadalentín, Región de Murcia, 30850, España",
+   "boundingbox": [
+    "37.7614045",
+    "37.7634962",
+    "-1.5012014",
+    "-1.4993037"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal%2C+Las+Torres+de+Cotillas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294713134,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 531101971,
+   "lat": "38.0225892",
+   "lon": "-1.2515680",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.123750667577657e-05,
+   "addresstype": "leisure",
+   "name": "Complejo Municipal de Deportes",
+   "display_name": "Complejo Municipal de Deportes, Avenida de los Reyes Católicos, El Coto, Las Torres de Cotillas, Vega Media del Segura, Región de Murcia, 30565, España",
+   "boundingbox": [
+    "38.0215804",
+    "38.0239655",
+    "-1.2530587",
+    "-1.2501067"
+   ]
+  },
+  {
+   "place_id": 295941054,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 531313284,
+   "lat": "38.0241915",
+   "lon": "-1.2492112",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.123750667577657e-05,
+   "addresstype": "leisure",
+   "name": "Pista Municipal de Deporte",
+   "display_name": "Pista Municipal de Deporte, Calle Ecuador, El Coto, Las Torres de Cotillas, Vega Media del Segura, Región de Murcia, 30565, España",
+   "boundingbox": [
+    "38.0235840",
+    "38.0245568",
+    "-1.2496068",
+    "-1.2487104"
+   ]
+  },
+  {
+   "place_id": 294906115,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 531102024,
+   "lat": "38.0241852",
+   "lon": "-1.2524399",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.123750667577657e-05,
+   "addresstype": "leisure",
+   "name": "Piscina Municipal Cubierta",
+   "display_name": "Piscina Municipal Cubierta, Avenida de los Reyes Católicos, El Coto, Las Torres de Cotillas, Vega Media del Segura, Región de Murcia, 30565, España",
+   "boundingbox": [
+    "38.0238520",
+    "38.0244542",
+    "-1.2527198",
+    "-1.2521500"
+   ]
+  },
+  {
+   "place_id": 294619943,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 531102037,
+   "lat": "38.0241238",
+   "lon": "-1.2531033",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.123750667577657e-05,
+   "addresstype": "leisure",
+   "name": "Pabellón Municipal de Deportes \"Mireia Belmonte\"",
+   "display_name": "Pabellón Municipal de Deportes \"Mireia Belmonte\", Calle Arquero Damián Ordóñez, El Coto, Las Torres de Cotillas, Vega Media del Segura, Región de Murcia, 30565, España",
+   "boundingbox": [
+    "38.0238153",
+    "38.0243731",
+    "-1.2533767",
+    "-1.2528000"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Miguel+Indurain%2C+30565+Las+Torres+de+Cotillas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295173181,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 43735000,
+   "lat": "38.0231911",
+   "lon": "-1.2503279",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338457084000912,
+   "addresstype": "residential",
+   "name": "Calle Miguel Induráin",
+   "display_name": "Calle Miguel Induráin, El Coto, Las Torres de Cotillas, Vega Media del Segura, Región de Murcia, 30565, España",
+   "boundingbox": [
+    "38.0223266",
+    "38.0240550",
+    "-1.2505514",
+    "-1.2501064"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+La+Torre%2C+Los+Alc%C3%A1zares&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Municipal+de+Llano+de+Brujas%2C+Llano+de+Brujas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Vereda+Los+Zapatas%2C+Llano+de+Brujas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 304996038,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4350849693,
+   "lat": "38.0064030",
+   "lon": "-1.0690060",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "highway",
+   "name": "Vereda de los Zapatas",
+   "display_name": "Vereda de los Zapatas, Calle Mayor, Huerta de Llano de Brujas, El Salar, Llano de Brujas, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30161, España",
+   "boundingbox": [
+    "38.0063530",
+    "38.0064530",
+    "-1.0690560",
+    "-1.0689560"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Pit%C3%ADn%2C+San+Javier&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295166021,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 198268273,
+   "lat": "37.8069203",
+   "lon": "-0.8350628",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338643396658271,
+   "addresstype": "residential",
+   "name": "Calle Pitín",
+   "display_name": "Calle Pitín, San Javier, Campo de Cartagena y Mar Menor, Región de Murcia, 30720, España",
+   "boundingbox": [
+    "37.8065235",
+    "37.8072896",
+    "-0.8355049",
+    "-0.8345837"
+   ]
+  },
+  {
+   "place_id": 295957567,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 198268861,
+   "lat": "37.8093927",
+   "lon": "-0.8310606",
+   "category": "leisure",
+   "type": "stadium",
+   "place_rank": 30,
+   "importance": 5.31006332493632e-05,
+   "addresstype": "leisure",
+   "name": "Estadio Pitin",
+   "display_name": "Estadio Pitin, Calle Monasterio de Sigena, San Javier, Campo de Cartagena y Mar Menor, Región de Murcia, 30720, España",
+   "boundingbox": [
+    "37.8088357",
+    "37.8099496",
+    "-0.8318035",
+    "-0.8303176"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Explanada+Mariano+Rojas+1%2C+30730+San+Javier&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Estadio+Municipal+de+Mazarr%C3%B3n%2C+Mazarr%C3%B3n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294903050,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 514569613,
+   "lat": "37.6021781",
+   "lon": "-1.3114521",
+   "category": "leisure",
+   "type": "pitch",
+   "place_rank": 30,
+   "importance": 5.333867399095167e-05,
+   "addresstype": "leisure",
+   "name": "Estadio Municipal de Fútbol",
+   "display_name": "Estadio Municipal de Fútbol, Calle Londres, Rincones, Mazarrón, Bajo Guadalentín, Región de Murcia, 30870, España",
+   "boundingbox": [
+    "37.6016314",
+    "37.6027248",
+    "-1.3121421",
+    "-1.3107620"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Avenida+Juan+Carlos+I%2C+30870+Mazarr%C3%B3n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 296080663,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 314128556,
+   "lat": "37.6032524",
+   "lon": "-1.3089391",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.0533866720073243,
+   "addresstype": "residential",
+   "name": "Avenida de Juan Carlos I",
+   "display_name": "Avenida de Juan Carlos I, Rincones, Mazarrón, Bajo Guadalentín, Región de Murcia, 30870, España",
+   "boundingbox": [
+    "37.6028690",
+    "37.6036325",
+    "-1.3095857",
+    "-1.3082905"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=S%C3%A1nchez+C%C3%A1novas%2C+Molina+de+Segura&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 292647977,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 191296785,
+   "lat": "38.0507475",
+   "lon": "-1.2252084",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.270237277785943e-05,
+   "addresstype": "leisure",
+   "name": "Estadio Sánchez Cánovas",
+   "display_name": "Estadio Sánchez Cánovas, Avenida de la Huerta, Torrealta, Molina de Segura, Vega Media del Segura, Región de Murcia, 30560, España",
+   "boundingbox": [
+    "38.0501147",
+    "38.0516918",
+    "-1.2263331",
+    "-1.2243208"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Vereda+de+la+Cruz+14%2C+30500+Molina+de+Segura&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Municipal+San+Lorenzo%2C+Alguazas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 431883398,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1572310715,
+   "lat": "38.0513536",
+   "lon": "-1.2549825",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.0752269779461626e-05,
+   "addresstype": "leisure",
+   "name": "Campo Municipal de Fútbol San Lorenzo",
+   "display_name": "Campo Municipal de Fútbol San Lorenzo, RM-531, Polígono Industrial El Cortijo, Las Pullas, Alguazas, Vega Media del Segura, Región de Murcia, 30560, España",
+   "boundingbox": [
+    "38.0507721",
+    "38.0517821",
+    "-1.2554896",
+    "-1.2544491"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Carretera+Mula+39%2C+30560+Alguazas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295685785,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 737555022,
+   "lat": "38.0519304",
+   "lon": "-1.2517534",
+   "category": "highway",
+   "type": "primary",
+   "place_rank": 26,
+   "importance": 0.05338408560311281,
+   "addresstype": "primary",
+   "name": "Carretera de Mula",
+   "display_name": "Carretera de Mula, El Colmenar, Las Pullas, Alguazas, Vega Media del Segura, Región de Murcia, 30560, España",
+   "boundingbox": [
+    "38.0505223",
+    "38.0519407",
+    "-1.2553217",
+    "-1.2484818"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Las+Tejeras%2C+Los+Garres&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295254044,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1218276991,
+   "lat": "37.9632433",
+   "lon": "-1.0839947",
+   "category": "place",
+   "type": "neighbourhood",
+   "place_rank": 24,
+   "importance": 0.08006895780880442,
+   "addresstype": "neighbourhood",
+   "name": "Las Tejeras",
+   "display_name": "Las Tejeras, San José de la Vega, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30158, España",
+   "boundingbox": [
+    "37.9532433",
+    "37.9732433",
+    "-1.0939947",
+    "-1.0739947"
+   ]
+  },
+  {
+   "place_id": 295091006,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 10584813329,
+   "lat": "37.9609257",
+   "lon": "-1.0854628",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "highway",
+   "name": "Las Tejeras",
+   "display_name": "Las Tejeras, Camino San José, San José de La Montaña, Los Garres, Garres y Lages, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30158, España",
+   "boundingbox": [
+    "37.9608757",
+    "37.9609757",
+    "-1.0855128",
+    "-1.0854128"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Las+Tejeras%2C+30158+Los+Garres&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 296102067,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 137982083,
+   "lat": "37.9633586",
+   "lon": "-1.0862421",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Belando",
+   "display_name": "Calle Belando, Las Tejeras, San José de la Vega, Los Garres, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30158, España",
+   "boundingbox": [
+    "37.9629045",
+    "37.9638127",
+    "-1.0863568",
+    "-1.0861275"
+   ]
+  },
+  {
+   "place_id": 295084925,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 182081537,
+   "lat": "37.9640005",
+   "lon": "-1.0836544",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Sierra de Columbares",
+   "display_name": "Calle Sierra de Columbares, Las Tejeras, San José de la Vega, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30158, España",
+   "boundingbox": [
+    "37.9626783",
+    "37.9649640",
+    "-1.0839457",
+    "-1.0834603"
+   ]
+  },
+  {
+   "place_id": 293456374,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 182081536,
+   "lat": "37.9626816",
+   "lon": "-1.0835818",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle José Arce Jiménez",
+   "display_name": "Calle José Arce Jiménez, Las Tejeras, San José de la Vega, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30158, España",
+   "boundingbox": [
+    "37.9626093",
+    "37.9626865",
+    "-1.0843613",
+    "-1.0828061"
+   ]
+  },
+  {
+   "place_id": 295572929,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 541935752,
+   "lat": "37.9653410",
+   "lon": "-1.0840600",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Huertos",
+   "display_name": "Calle Huertos, Las Tejeras, San José de la Vega, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30158, España",
+   "boundingbox": [
+    "37.9652219",
+    "37.9654600",
+    "-1.0842313",
+    "-1.0838887"
+   ]
+  },
+  {
+   "place_id": 296061510,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 182081733,
+   "lat": "37.9614734",
+   "lon": "-1.0825175",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Corazón de Jesús",
+   "display_name": "Calle Corazón de Jesús, Las Tejeras, San José de la Vega, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30158, España",
+   "boundingbox": [
+    "37.9614168",
+    "37.9615300",
+    "-1.0828700",
+    "-1.0821650"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Armando+Mu%C3%B1oz+Calero%2C+%C3%81guilas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 292241712,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 108407929,
+   "lat": "37.4018261",
+   "lon": "-1.5957383",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053387581445029336,
+   "addresstype": "residential",
+   "name": "Calle Prolongación Armando Muñoz Calero",
+   "display_name": "Calle Prolongación Armando Muñoz Calero, Águilas, Alto Guadalentín, Región de Murcia, 30880, España",
+   "boundingbox": [
+    "37.3997122",
+    "37.4038870",
+    "-1.6003986",
+    "-1.5910585"
+   ]
+  },
+  {
+   "place_id": 293334466,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 141898457,
+   "lat": "37.4047160",
+   "lon": "-1.5865297",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053387581445029336,
+   "addresstype": "residential",
+   "name": "Calle Armando Muñoz Calero",
+   "display_name": "Calle Armando Muñoz Calero, El Hornillo, Águilas, Alto Guadalentín, Región de Murcia, 30880, España",
+   "boundingbox": [
+    "37.4045595",
+    "37.4048381",
+    "-1.5886067",
+    "-1.5844553"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal%2C+Abar%C3%A1n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 296770079,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 206416252,
+   "lat": "38.2118543",
+   "lon": "-1.3962238",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.13366903181051e-05,
+   "addresstype": "leisure",
+   "name": "Complejo Municipal de Deportes Príncipe de Asturias",
+   "display_name": "Complejo Municipal de Deportes Príncipe de Asturias, Avenida de la Reina Sofía, Virgen del Oro, Abarán, Vega Alta del Segura, Región de Murcia, 30550, España",
+   "boundingbox": [
+    "38.2107769",
+    "38.2129513",
+    "-1.3974225",
+    "-1.3954035"
+   ]
+  },
+  {
+   "place_id": 295660444,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 515820550,
+   "lat": "38.2114306",
+   "lon": "-1.3965045",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.13366903181051e-05,
+   "addresstype": "leisure",
+   "name": "Pabellón Municipal de Deportes",
+   "display_name": "Pabellón Municipal de Deportes, Avenida de la Reina Sofía, Virgen del Oro, Abarán, Vega Alta del Segura, Región de Murcia, 30550, España",
+   "boundingbox": [
+    "38.2111761",
+    "38.2116853",
+    "-1.3967643",
+    "-1.3962448"
+   ]
+  },
+  {
+   "place_id": 295729900,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 515849246,
+   "lat": "38.2011440",
+   "lon": "-1.3977687",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.13366903181051e-05,
+   "addresstype": "leisure",
+   "name": "Piscina Municipal Climatizada",
+   "display_name": "Piscina Municipal Climatizada, Calle Constantino Gómez Cano, Virgen del Oro, Abarán, Vega Alta del Segura, Región de Murcia, 30550, España",
+   "boundingbox": [
+    "38.2009407",
+    "38.2013210",
+    "-1.3980228",
+    "-1.3975185"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Las+Colonias%2C+Abar%C3%A1n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 292666416,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5038960714,
+   "lat": "38.2071026",
+   "lon": "-1.3778176",
+   "category": "amenity",
+   "type": "restaurant",
+   "place_rank": 30,
+   "importance": 5.13366903181051e-05,
+   "addresstype": "amenity",
+   "name": "Las Colonias",
+   "display_name": "Las Colonias, RM-513, Barranco Molax, Abarán, Vega Alta del Segura, Región de Murcia, 30550, España",
+   "boundingbox": [
+    "38.2070526",
+    "38.2071526",
+    "-1.3778676",
+    "-1.3777676"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Avenida+de+la+Estaci%C3%B3n%2C+30550+Abar%C3%A1n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294533771,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 28125011,
+   "lat": "38.2084555",
+   "lon": "-1.3896133",
+   "category": "highway",
+   "type": "primary",
+   "place_rank": 26,
+   "importance": 0.05338467002365145,
+   "addresstype": "primary",
+   "name": "Avenida de la Estación",
+   "display_name": "Avenida de la Estación, Pisos de Carmelo, Virgen del Oro, Abarán, Vega Alta del Segura, Región de Murcia, 30550, España",
+   "boundingbox": [
+    "38.2075580",
+    "38.2086382",
+    "-1.3919906",
+    "-1.3874205"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Juan+de+la+Cierva%2C+Lorqu%C3%AD&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294420939,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 167986649,
+   "lat": "38.0855666",
+   "lon": "-1.2471268",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053383984893568284,
+   "addresstype": "residential",
+   "name": "Avenida del Ingeniero Juan de la Cierva",
+   "display_name": "Avenida del Ingeniero Juan de la Cierva, Lorquí, Vega Media del Segura, Región de Murcia, 30564, España",
+   "boundingbox": [
+    "38.0840519",
+    "38.0870795",
+    "-1.2474496",
+    "-1.2467926"
+   ]
+  },
+  {
+   "place_id": 294413225,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 167986522,
+   "lat": "38.0855831",
+   "lon": "-1.2472151",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053383984893568284,
+   "addresstype": "tertiary",
+   "name": "Avenida del Ingeniero Juan de la Cierva",
+   "display_name": "Avenida del Ingeniero Juan de la Cierva, Lorquí, Vega Media del Segura, Región de Murcia, 30564, España",
+   "boundingbox": [
+    "38.0840872",
+    "38.0870791",
+    "-1.2475455",
+    "-1.2468856"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Andr%C3%A9s+Abenza%2C+Archena&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Cristian+Portugu%C3%A9s%2C+Beniel&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=El+Chinarral%2C+Hoya+del+Campo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+Puerto+Lumbreras%2C+Puerto+Lumbreras&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295600891,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 508796126,
+   "lat": "37.5466145",
+   "lon": "-1.8122442",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.2061493858198173e-05,
+   "addresstype": "leisure",
+   "name": "Complejo Municipal de Deportes de Puerto Lumbreras",
+   "display_name": "Complejo Municipal de Deportes de Puerto Lumbreras, D-19, Las Casicas, Puerto Lumbreras, Alto Guadalentín, Región de Murcia, 30890, España",
+   "boundingbox": [
+    "37.5455845",
+    "37.5477081",
+    "-1.8149817",
+    "-1.8094880"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=La+Caverina%2C+Calasparra&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294646678,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 155015403,
+   "lat": "38.2316996",
+   "lon": "-1.7045351",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.177920195310929e-05,
+   "addresstype": "leisure",
+   "name": "Complejo Municipal de Deportes La Caverina",
+   "display_name": "Complejo Municipal de Deportes La Caverina, Calle José Soler Gomariz, Cañada de Manrique, Calasparra, Noroeste, Región de Murcia, 30420, España",
+   "boundingbox": [
+    "38.2309000",
+    "38.2325265",
+    "-1.7063154",
+    "-1.7034253"
+   ]
+  },
+  {
+   "place_id": 295680599,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 79652195,
+   "lat": "38.2318334",
+   "lon": "-1.7027977",
+   "category": "leisure",
+   "type": "stadium",
+   "place_rank": 30,
+   "importance": 5.177920195310929e-05,
+   "addresstype": "leisure",
+   "name": "Plaza de Toros La Caverina",
+   "display_name": "Plaza de Toros La Caverina, Calle Berberín, Cañada de Manrique, Calasparra, Noroeste, Región de Murcia, 30420, España",
+   "boundingbox": [
+    "38.2315025",
+    "38.2321241",
+    "-1.7031249",
+    "-1.7024517"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Jos%C3%A9+Manuel+Aroca%2C+Corvera&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Payaso+Regaeras%2C+30153+Corvera&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 293507653,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 39425432,
+   "lat": "37.8312667",
+   "lon": "-1.1543500",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Payaso Regaeras",
+   "display_name": "Calle Payaso Regaeras, Corvera, Murcia, Campo de Cartagena y Mar Menor, Región de Murcia, 30153, España",
+   "boundingbox": [
+    "37.8300243",
+    "37.8327003",
+    "-1.1563786",
+    "-1.1523859"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=El+Curt%C3%ADs%2C+Mula&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campus+Universitario%2C+Espinardo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+La+Alberca%2C+La+Alberca&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 296111542,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 63573786,
+   "lat": "37.9460337",
+   "lon": "-1.1450288",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "leisure",
+   "name": "Piscina municipal de la Alberca",
+   "display_name": "Piscina municipal de la Alberca, Avenida Ocho de Marzo, Alberca de las Torres, La Alberca, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30150, España",
+   "boundingbox": [
+    "37.9457534",
+    "37.9462357",
+    "-1.1456076",
+    "-1.1444488"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Camino+Paloma%2C+30150+La+Alberca&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294777971,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 546340833,
+   "lat": "37.9383674",
+   "lon": "-1.1491519",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Camino de la Paloma",
+   "display_name": "Camino de la Paloma, Montevida, Alberca de las Torres, La Alberca, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30150, España",
+   "boundingbox": [
+    "37.9373439",
+    "37.9394189",
+    "-1.1507169",
+    "-1.1476072"
+   ]
+  },
+  {
+   "place_id": 293290622,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 516767519,
+   "lat": "37.9402274",
+   "lon": "-1.1461154",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Camino de la Paloma",
+   "display_name": "Camino de la Paloma, Alberca de las Torres, La Alberca, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30150, España",
+   "boundingbox": [
+    "37.9397099",
+    "37.9406160",
+    "-1.1470275",
+    "-1.1451482"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Antonio+Mart%C3%ADnez%2C+Caravaca+de+la+Cruz&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295309497,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1020786397,
+   "lat": "38.0974733",
+   "lon": "-1.8677294",
+   "category": "leisure",
+   "type": "pitch",
+   "place_rank": 30,
+   "importance": 5.435034714270264e-05,
+   "addresstype": "leisure",
+   "name": "Antonio Martínez \"El Morao\"",
+   "display_name": "Antonio Martínez \"El Morao\", Calle Bécquer, El Carrascalejo, Caravaca de la Cruz, Noroeste, Región de Murcia, 30400, España",
+   "boundingbox": [
+    "38.0969631",
+    "38.0979864",
+    "-1.8682267",
+    "-1.8672306"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Jos%C3%A9+Antonio+P%C3%A9rez%2C+San+Pedro+del+Pinatar&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 293879930,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 126678036,
+   "lat": "37.8179986",
+   "lon": "-0.7917968",
+   "category": "leisure",
+   "type": "stadium",
+   "place_rank": 30,
+   "importance": 5.271457999537678e-05,
+   "addresstype": "leisure",
+   "name": "Estadio José Antonio Pérez",
+   "display_name": "Estadio José Antonio Pérez, Avenida de las Palmeras, Lo Pagán, Lo Pagan, San Pedro del Pinatar, Campo de Cartagena y Mar Menor, Región de Murcia, 30740, España",
+   "boundingbox": [
+    "37.8174612",
+    "37.8185359",
+    "-0.7925091",
+    "-0.7910846"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Las+Pozas%2C+Yecla&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+La+Uni%C3%B3n%2C+La+Uni%C3%B3n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Plaza+de+los+S%C3%A1nchez%2C+30360+La+Uni%C3%B3n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+Sangonera+la+Seca%2C+Sangonera+la+Seca&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Salzillo%2C+30835+Sangonera+la+Seca&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295676099,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1312444817,
+   "lat": "37.9608620",
+   "lon": "-1.2305889",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338584039063093,
+   "addresstype": "residential",
+   "name": "Calle Salzillo",
+   "display_name": "Calle Salzillo, San Jose de la Montaña, Sangonera la Seca, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30835, España",
+   "boundingbox": [
+    "37.9596869",
+    "37.9620397",
+    "-1.2315892",
+    "-1.2295856"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Ciudad+Deportiva+Valverde+Reina%2C+Totana&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294917792,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 792188251,
+   "lat": "37.7920305",
+   "lon": "-1.4865880",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.3094529640604524e-05,
+   "addresstype": "leisure",
+   "name": "Ciudad Deportiva Valverde Reina",
+   "display_name": "Ciudad Deportiva Valverde Reina, Camino de la Tira del Lienzo, La Costera, Totana, Bajo Guadalentín, Región de Murcia, 30850, España",
+   "boundingbox": [
+    "37.7910376",
+    "37.7930022",
+    "-1.4890533",
+    "-1.4845521"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Paraje+La+Tira+del+Lienzo%2C+Totana&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Complejo+Deportivo%2C+Mazarr%C3%B3n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Javal%C3%AD+Viejo%E2%80%93La+%C3%91ora%2C+Javal%C3%AD+Viejo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Camino+Cementerio%2C+30831+Javal%C3%AD+Viejo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 293061075,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 108312048,
+   "lat": "37.9943050",
+   "lon": "-1.2000855",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Camino del Cementerio",
+   "display_name": "Camino del Cementerio, Javali Viejo o El Lugarico, Javalí Viejo, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30830, España",
+   "boundingbox": [
+    "37.9924699",
+    "37.9960355",
+    "-1.2022923",
+    "-1.1977836"
+   ]
+  },
+  {
+   "place_id": 295060451,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1110633514,
+   "lat": "37.9965836",
+   "lon": "-1.1979307",
+   "category": "highway",
+   "type": "unclassified",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "unclassified",
+   "name": "Camino del Cementerio",
+   "display_name": "Camino del Cementerio, Javali Viejo o El Lugarico, Javalí Viejo, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30830, España",
+   "boundingbox": [
+    "37.9960355",
+    "37.9971136",
+    "-1.1981342",
+    "-1.1977836"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Leonardo+Murcia+Ib%C3%A1%C3%B1ez%2C+Blanca&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+Cabezo+de+Torres%2C+Cabezo+de+Torres&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Rambla+del+Carmen%2C+30110+Cabezo+de+Torres&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 291328921,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 28536481,
+   "lat": "38.0260549",
+   "lon": "-1.1187030",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle de la Rambla del Carmen",
+   "display_name": "Calle de la Rambla del Carmen, Cabezo de Torres, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30110, España",
+   "boundingbox": [
+    "38.0219097",
+    "38.0293900",
+    "-1.1219826",
+    "-1.1162887"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Patricio+Pelegr%C3%ADn+Nicol%C3%A1s%2C+Beniaj%C3%A1n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Camino+de+los+Marques%2C+30570+Beniaj%C3%A1n&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+Jos%C3%A9+Barn%C3%A9s%2C+Murcia&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Auditorium%2C+Murcia&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295254622,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 28519773,
+   "lat": "37.9941034",
+   "lon": "-1.1341175",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Auditorium",
+   "display_name": "Calle Auditorium, Santa María de Gracia, Murcia, La Arboleja, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30008, España",
+   "boundingbox": [
+    "37.9939507",
+    "37.9942352",
+    "-1.1348148",
+    "-1.1334162"
+   ]
+  },
+  {
+   "place_id": 295447064,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 9193757780,
+   "lat": "37.9942640",
+   "lon": "-1.1336138",
+   "category": "amenity",
+   "type": "construction",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "amenity",
+   "name": "Calle Auditorium",
+   "display_name": "Calle Auditorium, Santa María de Gracia, Murcia, La Arboleja, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30008, España",
+   "boundingbox": [
+    "37.9942140",
+    "37.9943140",
+    "-1.1336638",
+    "-1.1335638"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+El+Esparragal%2C+El+Esparragal&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Mayor%2C+30163+El+Esparragal&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294429618,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 823063644,
+   "lat": "38.0372304",
+   "lon": "-1.0747391",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Isla Mayor",
+   "display_name": "Calle Isla Mayor, Esparragal, El Esparragal, Esparragal, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30163, España",
+   "boundingbox": [
+    "38.0366469",
+    "38.0378137",
+    "-1.0747970",
+    "-1.0746784"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Complejo+Deportivo+Jos%C3%A9+Luis+Belda%2C+Fortuna&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Las+Canteras%2C+El+Puntal&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Canteras%2C+30100+El+Puntal&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 296331254,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 209858650,
+   "lat": "38.0189290",
+   "lon": "-1.1452928",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Canteras",
+   "display_name": "Calle Canteras, El Puntal, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30110, España",
+   "boundingbox": [
+    "38.0187487",
+    "38.0191065",
+    "-1.1457120",
+    "-1.1448725"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+Almarjal%2C+Ceheg%C3%ADn&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Avenida+de+los+Deportes%2C+30430+Ceheg%C3%ADn&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 292665337,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 223334110,
+   "lat": "38.0877371",
+   "lon": "-1.7860181",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338533989471271,
+   "addresstype": "residential",
+   "name": "Avenida de los Deportes",
+   "display_name": "Avenida de los Deportes, Polígono Industrial Almarjal, Campillo y Suertes, Cehegín, Noroeste, Región de Murcia, 30430, España",
+   "boundingbox": [
+    "38.0870588",
+    "38.0884155",
+    "-1.7877298",
+    "-1.7843063"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+El+Raal%2C+El+Raal&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Huerta+de+Murcia%2C+30139+El+Raal&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294526961,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 724679555,
+   "lat": "38.0407891",
+   "lon": "-1.0276452",
+   "category": "amenity",
+   "type": "place_of_worship",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "amenity",
+   "name": "Iglesia de El Raal",
+   "display_name": "Iglesia de El Raal, Calle Escuelas, Huerta del Raal, El Raal, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30139, España",
+   "boundingbox": [
+    "38.0405841",
+    "38.0409836",
+    "-1.0278922",
+    "-1.0273947"
+   ]
+  },
+  {
+   "place_id": 294393438,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 309274548,
+   "lat": "38.0414628",
+   "lon": "-1.0270796",
+   "category": "amenity",
+   "type": "library",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "amenity",
+   "name": "Biblioteca de El Raal",
+   "display_name": "Biblioteca de El Raal, Calle Mayor, Huerta del Raal, El Raal, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30139, España",
+   "boundingbox": [
+    "38.0413316",
+    "38.0415940",
+    "-1.0272561",
+    "-1.0269030"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+La+Torre%2C+Puente+Tocinos&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Plaza+Regi%C3%B3n+de+Murcia%2C+Puente+Tocinos&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295096114,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 598942359,
+   "lat": "37.9925308",
+   "lon": "-1.0988999",
+   "category": "leisure",
+   "type": "sports_hall",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "leisure",
+   "name": "Polideportivo Puente Tocinos",
+   "display_name": "Polideportivo Puente Tocinos, Plaza Región Murciana, Ermita de los Remedios, Puente Tocinos, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30006, España",
+   "boundingbox": [
+    "37.9922528",
+    "37.9928086",
+    "-1.0992731",
+    "-1.0985267"
+   ]
+  },
+  {
+   "place_id": 295258931,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 142399375,
+   "lat": "37.9950306",
+   "lon": "-1.1016096",
+   "category": "amenity",
+   "type": "community_centre",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "amenity",
+   "name": "Centro Cultural y Social de Puente Tocinos",
+   "display_name": "Centro Cultural y Social de Puente Tocinos, Plaza de América, Ermita de los Remedios, Puente Tocinos, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30006, España",
+   "boundingbox": [
+    "37.9948608",
+    "37.9951993",
+    "-1.1018112",
+    "-1.1014078"
+   ]
+  },
+  {
+   "place_id": 291733039,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3146059208,
+   "lat": "37.9949649",
+   "lon": "-1.1015487",
+   "category": "amenity",
+   "type": "library",
+   "place_rank": 30,
+   "importance": 6.895780880441012e-05,
+   "addresstype": "amenity",
+   "name": "Biblioteca de Puente Tocinos",
+   "display_name": "Biblioteca de Puente Tocinos, Plaza de América, Ermita de los Remedios, Puente Tocinos, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30006, España",
+   "boundingbox": [
+    "37.9949149",
+    "37.9950149",
+    "-1.1015987",
+    "-1.1014987"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Jos%C3%A9+Antonio+Camacho%2C+Ceut%C3%AD&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294363820,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 346277362,
+   "lat": "38.0819716",
+   "lon": "-1.2875132",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.0592050049546314e-05,
+   "addresstype": "leisure",
+   "name": "Complejo Municipal de Deportes \"José Antonio Camacho\"",
+   "display_name": "Complejo Municipal de Deportes \"José Antonio Camacho\", Carretera de Mula, Los Torraos, Ceutí, Vega Media del Segura, Región de Murcia, 30562, España",
+   "boundingbox": [
+    "38.0812713",
+    "38.0826763",
+    "-1.2882930",
+    "-1.2867456"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+La+Hoya%2C+Jumilla&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+Sucina%2C+Sucina&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Camino+Avileses%2C+30579+Sucina&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+El+Palmar%2C+El+Palmar&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Polideportivo%2C+30120+El+Palmar&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 292765226,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 136286795,
+   "lat": "37.9326246",
+   "lon": "-1.1608782",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle del Polideportivo",
+   "display_name": "Calle del Polideportivo, El Palmar o Lugar de Don Juan, El Palmar, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30120, España",
+   "boundingbox": [
+    "37.9309994",
+    "37.9342490",
+    "-1.1610668",
+    "-1.1606968"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Gabriel+Serrano%2C+Espinardo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Am%C3%A9rica%2C+30100+Espinardo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294722029,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 103980813,
+   "lat": "38.0104247",
+   "lon": "-1.1603439",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle América",
+   "display_name": "Calle América, Espinardo, Murcia, El Puntal, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30100, España",
+   "boundingbox": [
+    "38.0090554",
+    "38.0117901",
+    "-1.1612089",
+    "-1.1594763"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Adri%C3%A1n+Hern%C3%A1ndez%2C+Churra&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Juan+Aguilar+Amat%2C+30111+Churra&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295867397,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 43689433,
+   "lat": "38.0237713",
+   "lon": "-1.1377805",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Juan Aguilar Amat",
+   "display_name": "Calle Juan Aguilar Amat, Torre Alcayna, Churra, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30110, España",
+   "boundingbox": [
+    "38.0214848",
+    "38.0258223",
+    "-1.1391752",
+    "-1.1367336"
+   ]
+  },
+  {
+   "place_id": 296115830,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 895929871,
+   "lat": "38.0263599",
+   "lon": "-1.1395345",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Juan Aguilar Amat",
+   "display_name": "Calle Juan Aguilar Amat, Churra, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30110, España",
+   "boundingbox": [
+    "38.0258223",
+    "38.0268932",
+    "-1.1399001",
+    "-1.1391752"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Dolores+de+Pacheco%2C+Dolores+de+Pacheco&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+Balsicas%2C+Balsicas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Los+Cuatro+Vientos%2C+Fuente+%C3%81lamo+de+Murcia&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Municipal+de+Pliego%2C+Pliego&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 293222238,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 300753763,
+   "lat": "37.9829307",
+   "lon": "-1.5039023",
+   "category": "landuse",
+   "type": "cemetery",
+   "place_rank": 24,
+   "importance": 0.08005018005645835,
+   "addresstype": "cemetery",
+   "name": "Cementerio municipal",
+   "display_name": "Cementerio municipal, Pliego, Río Mula, Región de Murcia, España",
+   "boundingbox": [
+    "37.9821512",
+    "37.9836274",
+    "-1.5048024",
+    "-1.5029114"
+   ]
+  },
+  {
+   "place_id": 293222184,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 529173574,
+   "lat": "37.9874207",
+   "lon": "-1.5040296",
+   "category": "landuse",
+   "type": "grass",
+   "place_rank": 24,
+   "importance": 0.08005018005645835,
+   "addresstype": "grass",
+   "name": "Piscina Municipal",
+   "display_name": "Piscina Municipal, Pliego, Río Mula, Región de Murcia, España",
+   "boundingbox": [
+    "37.9872100",
+    "37.9877945",
+    "-1.5044516",
+    "-1.5036784"
+   ]
+  },
+  {
+   "place_id": 293937212,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 529173573,
+   "lat": "37.9866478",
+   "lon": "-1.5039327",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.018005645833551e-05,
+   "addresstype": "leisure",
+   "name": "Complejo Municipal de Deportes",
+   "display_name": "Complejo Municipal de Deportes, Calle Francisco Salzillo, Pliego, Río Mula, Región de Murcia, 30176, España",
+   "boundingbox": [
+    "37.9859664",
+    "37.9873004",
+    "-1.5048963",
+    "-1.5029502"
+   ]
+  },
+  {
+   "place_id": 293937312,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 529175495,
+   "lat": "37.9851700",
+   "lon": "-1.5048201",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.018005645833551e-05,
+   "addresstype": "leisure",
+   "name": "Pabellón Municipal de Deportes",
+   "display_name": "Pabellón Municipal de Deportes, Calle Picos de Europa, Pliego, Río Mula, Región de Murcia, 30176, España",
+   "boundingbox": [
+    "37.9849238",
+    "37.9854061",
+    "-1.5052255",
+    "-1.5044157"
+   ]
+  },
+  {
+   "place_id": 295078698,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 528534982,
+   "lat": "37.9909689",
+   "lon": "-1.5077340",
+   "category": "amenity",
+   "type": "community_centre",
+   "place_rank": 30,
+   "importance": 5.018005645833551e-05,
+   "addresstype": "amenity",
+   "name": "Edificio Municipal de Servicios Comunitarios",
+   "display_name": "Edificio Municipal de Servicios Comunitarios, Calle San Benito, Pliego, Río Mula, Región de Murcia, 30176, España",
+   "boundingbox": [
+    "37.9907416",
+    "37.9911244",
+    "-1.5079422",
+    "-1.5075278"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Mula+Deportiva+Jos%C3%A9+Soriano+Chac%C3%B3n%2C+Mula&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+Llano+de+Brujas%2C+Llano+de+Brujas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+Javal%C3%AD+Nuevo%2C+Javal%C3%AD+Nuevo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+Las+Escuelas%2C+30832+Javal%C3%AD+Nuevo&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Polideportivo+Municipal+Casillas%2C+Casillas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Avenida+de+Murcia%2C+Casillas&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 294457309,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 28506806,
+   "lat": "38.0147196",
+   "lon": "-1.0941005",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Avenida de Murcia",
+   "display_name": "Avenida de Murcia, Lugar de Casillas o Ermita de Buendia, Monteagudo, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30160, España",
+   "boundingbox": [
+    "38.0105480",
+    "38.0189329",
+    "-1.1030453",
+    "-1.0851579"
+   ]
+  },
+  {
+   "place_id": 294457219,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1308042749,
+   "lat": "38.0106250",
+   "lon": "-1.1031820",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Avenida de Murcia",
+   "display_name": "Avenida de Murcia, Huerta de Monteagudo, Monteagudo, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30160, España",
+   "boundingbox": [
+    "38.0105706",
+    "38.0106542",
+    "-1.1033274",
+    "-1.1030453"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Campo+Municipal+Pati%C3%B1o%2C+Pati%C3%B1o&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Calle+C%C3%ADrculo+Agr%C3%ADcola%2C+Pati%C3%B1o&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 296505475,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 678598637,
+   "lat": "37.9622155",
+   "lon": "-1.1270032",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle Círculo Agrícola",
+   "display_name": "Calle Círculo Agrícola, Ermita de Patiño, Patiño, San Benito, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30010, España",
+   "boundingbox": [
+    "37.9620866",
+    "37.9623444",
+    "-1.1275519",
+    "-1.1264545"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Casa+Felipe%2C+Moratalla&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [],
+ "https://nominatim.openstreetmap.org/search?q=Municipal+San+Jos%C3%A9+de+la+Vega%2C+San+Jos%C3%A9+de+la+Vega&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 296272384,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 425461278,
+   "lat": "38.1280532",
+   "lon": "-0.8735920",
+   "category": "leisure",
+   "type": "sports_centre",
+   "place_rank": 30,
+   "importance": 5.680399786369142e-05,
+   "addresstype": "leisure",
+   "name": "Centro deportivo municipal",
+   "display_name": "Centro deportivo municipal, Calle Francisco Martínez Gilabert, San José, Callosa de Segura, La Vega Baja, Alicante, Comunidad Valenciana, 03360, España",
+   "boundingbox": [
+    "38.1274502",
+    "38.1287835",
+    "-0.8743073",
+    "-0.8732005"
+   ]
+  },
+  {
+   "place_id": 295986177,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 245772131,
+   "lat": "38.1294195",
+   "lon": "-0.8758821",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 5.680399786369142e-05,
+   "addresstype": "amenity",
+   "name": "Escuela Infantil Municipal de Callosa de Segura",
+   "display_name": "Escuela Infantil Municipal de Callosa de Segura, Avenida Juan Pablo II, San José, Callosa de Segura, La Vega Baja, Alicante, Comunidad Valenciana, 03360, España",
+   "boundingbox": [
+    "38.1293171",
+    "38.1295344",
+    "-0.8760562",
+    "-0.8757343"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Calle+San+Manuel+91%2C+30570+San+Jos%C3%A9+de+la+Vega&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": [
+  {
+   "place_id": 295083581,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 104648381,
+   "lat": "37.9676561",
+   "lon": "-1.0797677",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05340229114213775,
+   "addresstype": "residential",
+   "name": "Calle San Manuel",
+   "display_name": "Calle San Manuel, Casas Nuevas, San José de la Vega, Murcia, Área Metropolitana de Murcia, Región de Murcia, 30570, España",
+   "boundingbox": [
+    "37.9671870",
+    "37.9681001",
+    "-1.0807323",
+    "-1.0787927"
+   ]
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?q=Los+Yesares%2C+Zarcilla+de+Ramos&format=jsonv2&countrycodes=es&viewbox=-2.40%2C38.80%2C-0.60%2C37.30&bounded=1&limit=5&accept-language=es": []
+}

@@ -247,10 +247,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Nicol%C3%A1s%20de%20las%20Pe%C3%B1as%2C%20Bullas%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 11,
     "pinLocality": "Bullas",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.048,
-    "lon": -1.67
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/180399112",
+    "lat": 38.045131,
+    "lon": -1.674979
   },
   {
     "name": "CD Algar",
@@ -339,10 +339,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Juan%20Cayuela%2C%20Totana%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 15,
     "pinLocality": "Totana",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.769,
-    "lon": -1.502
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/769998302",
+    "lat": 37.762752,
+    "lon": -1.501153
   },
   {
     "name": "Cotillas CD",
@@ -454,10 +454,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Pit%C3%ADn%2C%20San%20Javier%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 20,
     "pinLocality": "San Javier",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.805,
-    "lon": -0.837
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/198268861",
+    "lat": 37.809393,
+    "lon": -0.831061
   },
   {
     "name": "Mazarrón FC",
@@ -500,10 +500,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=S%C3%A1nchez%20C%C3%A1novas%2C%20Molina%20de%20Segura%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 22,
     "pinLocality": "Molina de Segura",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.052,
-    "lon": -1.212
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/191296785",
+    "lat": 38.050747,
+    "lon": -1.225208
   },
   {
     "name": "SFC Minerva",
@@ -546,10 +546,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Municipal%20San%20Lorenzo%2C%20Alguazas%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 24,
     "pinLocality": "Alguazas",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.052,
-    "lon": -1.251
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/1572310715",
+    "lat": 38.051354,
+    "lon": -1.254982
   },
   {
     "name": "UD Los Garres",
@@ -753,10 +753,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Polideportivo%20Municipal%20Puerto%20Lumbreras%2C%20Puerto%20Lumbreras%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 33,
     "pinLocality": "Puerto Lumbreras",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.563,
-    "lon": -1.808
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/508796126",
+    "lat": 37.546614,
+    "lon": -1.812244
   },
   {
     "name": "CF Lorca Deportiva B",
@@ -799,10 +799,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=La%20Caverina%2C%20Calasparra%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 35,
     "pinLocality": "Calasparra",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.229,
-    "lon": -1.698
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/79652195",
+    "lat": 38.231833,
+    "lon": -1.702798
   },
   {
     "name": "Deportivo Murcia FC",
@@ -937,10 +937,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Polideportivo%20Municipal%20La%20Alberca%2C%20Murcia%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 41,
     "pinLocality": "La Alberca",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.945,
-    "lon": -1.141
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/63573786",
+    "lat": 37.946034,
+    "lon": -1.145029
   },
   {
     "name": "UD Caravaca",
@@ -960,10 +960,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Antonio%20Mart%C3%ADnez%20%28El%20Morao%29%2C%20Caravaca%20de%20la%20Cruz%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 42,
     "pinLocality": "Caravaca de la Cruz",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.106,
-    "lon": -1.861
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/1020786397",
+    "lat": 38.097473,
+    "lon": -1.867729
   },
   {
     "name": "UD Pinatar",
@@ -983,10 +983,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Jos%C3%A9%20Antonio%20P%C3%A9rez%2C%20San%20Pedro%20del%20Pinatar%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 43,
     "pinLocality": "San Pedro del Pinatar",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.835,
-    "lon": -0.79
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/126678036",
+    "lat": 37.817999,
+    "lon": -0.791797
   },
   {
     "name": "Yeclano Deportivo B",
@@ -1075,10 +1075,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Polideportivo%20Municipal%20La%20Alberca%2C%20Murcia%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 47,
     "pinLocality": "La Alberca",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.945,
-    "lon": -1.141
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/63573786",
+    "lat": 37.946034,
+    "lon": -1.145029
   },
   {
     "name": "CD Ciudad de La Unión",
@@ -1213,10 +1213,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Ciudad%20Deportiva%20Valverde%20Reina%2C%20Totana%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 53,
     "pinLocality": "Totana",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.769,
-    "lon": -1.502
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/792188251",
+    "lat": 37.792031,
+    "lon": -1.486588
   },
   {
     "name": "Club Deportiva Minera B",
@@ -1351,10 +1351,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Municipal%20San%20Lorenzo%2C%20Alguazas%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 59,
     "pinLocality": "Alguazas",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.052,
-    "lon": -1.251
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/1572310715",
+    "lat": 38.051354,
+    "lon": -1.254982
   },
   {
     "name": "AD Blanca San Roque",
@@ -1443,10 +1443,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Nicol%C3%A1s%20de%20las%20Pe%C3%B1as%2C%20Bullas%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 63,
     "pinLocality": "Bullas",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.048,
-    "lon": -1.67
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/180399112",
+    "lat": 38.045131,
+    "lon": -1.674979
   },
   {
     "name": "CAP Ciudad de Murcia",
@@ -1627,10 +1627,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=S%C3%A1nchez%20C%C3%A1novas%2C%20Molina%20de%20Segura%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 71,
     "pinLocality": "Molina de Segura",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.052,
-    "lon": -1.212
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/191296785",
+    "lat": 38.050747,
+    "lon": -1.225208
   },
   {
     "name": "EF El Raal",
@@ -1696,10 +1696,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Jos%C3%A9%20Antonio%20Camacho%2C%20Ceut%C3%AD%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 74,
     "pinLocality": "Ceutí",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.079,
-    "lon": -1.269
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/346277362",
+    "lat": 38.081972,
+    "lon": -1.287513
   },
   {
     "name": "Jumilla Atlético CF",
@@ -1788,10 +1788,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Polideportivo%20Municipal%20Puerto%20Lumbreras%2C%20Puerto%20Lumbreras%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 78,
     "pinLocality": "Puerto Lumbreras",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.563,
-    "lon": -1.808
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/508796126",
+    "lat": 37.546614,
+    "lon": -1.812244
   },
   {
     "name": "ED Azarbe",
@@ -1903,10 +1903,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Jos%C3%A9%20Antonio%20P%C3%A9rez%2C%20San%20Pedro%20del%20Pinatar%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 83,
     "pinLocality": "San Pedro del Pinatar",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 37.835,
-    "lon": -0.79
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/126678036",
+    "lat": 37.817999,
+    "lon": -0.791797
   },
   {
     "name": "EMF Fuente Álamo",
@@ -1995,10 +1995,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Municipal%20San%20Lorenzo%2C%20Alguazas%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 87,
     "pinLocality": "Alguazas",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.052,
-    "lon": -1.251
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/1572310715",
+    "lat": 38.051354,
+    "lon": -1.254982
   },
   {
     "name": "AD Pliego",
@@ -2064,10 +2064,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=Municipal%20San%20Lorenzo%2C%20Alguazas%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 90,
     "pinLocality": "Alguazas",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.052,
-    "lon": -1.251
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/1572310715",
+    "lat": 38.051354,
+    "lon": -1.254982
   },
   {
     "name": "CD Plus Ultra",
@@ -2156,10 +2156,10 @@
     "mapSearch": "https://www.google.com/maps/search/?api=1&query=La%20Caverina%2C%20Calasparra%2C%20Regi%C3%B3n%20de%20Murcia%2C%20Espa%C3%B1a",
     "id": 94,
     "pinLocality": "Calasparra",
-    "precision": "locality",
-    "coordinateSource": null,
-    "lat": 38.229,
-    "lon": -1.698
+    "precision": "geocoded",
+    "coordinateSource": "https://www.openstreetmap.org/way/79652195",
+    "lat": 38.231833,
+    "lon": -1.702798
   },
   {
     "name": "Ciudad de Mula CF",
