@@ -22,15 +22,18 @@ so the site can tell them apart from published stadium coordinates.
 
 Nominatim usage policy: https://operations.osmfoundation.org/policies/nominatim/
   - at most 1 request per second, single thread (this script waits 1.1 s)
-  - a User-Agent that identifies the app; pass your email with --contact
+  - a User-Agent that identifies the app: the script sends its own, with the repo link.
+    An email is optional: --contact adds one so the operators can reach you, which the
+    API docs suggest for large numbers of requests
   - cache results (every answer is stored in the cache file; reruns are free)
   - small one-off jobs only: don't schedule this or run it on every deploy
   - results are OSM data (ODbL): keep the OpenStreetMap attribution on the map
 
 Usage (from the repo root):
-  python3 tools/geocode_grounds.py --contact you@example.com            # dry run + report
-  python3 tools/geocode_grounds.py --contact you@example.com --write    # apply confident matches
-  python3 tools/geocode_grounds.py --offline --write --accept 16,70     # also apply reviewed rows, from cache
+  python3 tools/geocode_grounds.py                                       # dry run + report
+  python3 tools/geocode_grounds.py --write                               # apply confident matches
+  python3 tools/geocode_grounds.py --offline --write --accept 16,70      # also apply reviewed rows, from cache
+  python3 tools/geocode_grounds.py --contact you@example.com             # optional: include a contact email
 
 Standard library only, Python 3.9+.
 """
@@ -51,7 +54,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ENDPOINT = "https://nominatim.openstreetmap.org/search"
-APP = "murcia-football-map-geocoder/1.0 (+https://github.com/mazarzycki/murcia-football-map; {contact})"
+APP = "murcia-football-map-geocoder/1.0"
+APP_URL = "https://github.com/mazarzycki/murcia-football-map"
 # Region of Murcia, with a margin: left,top,right,bottom (lon,lat,lon,lat)
 VIEWBOX = "-2.40,38.80,-0.60,37.30"
 MIN_INTERVAL = 1.1  # seconds between live requests
@@ -131,6 +135,11 @@ def classify(result: dict) -> str | None:
     return None  # a village, district or area: no better than the current pin
 
 
+def user_agent(contact: str | None) -> str:
+    """'app/1.0 (+repo link)', with '; email' inside the brackets when one is given."""
+    return f"{APP} (+{APP_URL}" + (f"; {contact}" if contact else "") + ")"
+
+
 def osm_link(result: dict) -> str | None:
     kind, oid = result.get("osm_type"), result.get("osm_id")
     if kind in {"node", "way", "relation"} and oid:
@@ -172,7 +181,7 @@ class Nominatim:
             time.sleep(wait)
         self.last_request = time.monotonic()
         self.live_requests += 1
-        request = urllib.request.Request(url, headers={"User-Agent": APP.format(contact=self.contact)})
+        request = urllib.request.Request(url, headers={"User-Agent": user_agent(self.contact)})
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 return json.load(response)
@@ -232,7 +241,7 @@ def best(found: list[dict], max_km: float) -> dict | None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--contact", help="your email, sent to Nominatim as the policy asks (needed unless --offline)")
+    ap.add_argument("--contact", help="optional email sent to Nominatim so its operators can reach you")
     ap.add_argument("--write", action="store_true", help="update clubs.json (default: dry run)")
     ap.add_argument("--include-street", action="store_true", help="also apply street-only matches")
     ap.add_argument("--accept", default="", help="club ids to apply even though flagged for review, e.g. 16,70")
@@ -242,8 +251,8 @@ def main() -> None:
     ap.add_argument("--cache", type=Path, default=HERE / "nominatim-cache.json")
     ap.add_argument("--report", type=Path, default=HERE / "geocode-report.csv")
     args = ap.parse_args()
-    if not args.offline and not (args.contact and "@" in args.contact):
-        ap.error("pass --contact you@example.com (Nominatim's policy asks apps to identify themselves), or use --offline")
+    if args.contact is not None and "@" not in args.contact:
+        ap.error("--contact must be an email address, e.g. --contact you@example.com (or leave it out)")
     accept = {int(x) for x in re.findall(r"\d+", args.accept)}
     allowed = {"ground", "house"} | ({"street"} if args.include_street else set())
 

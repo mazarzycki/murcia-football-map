@@ -25,11 +25,11 @@ Copy `index.html`, `editor.html`, `clubs.json`, and the `vendor` folder into the
 `tools/geocode_grounds.py` looks up each approximate pin's ground in OpenStreetMap through the public Nominatim geocoder, by ground name and by street address. Python 3.9+, standard library only.
 
 ```
-python3 tools/geocode_grounds.py --contact you@example.com           # dry run, writes tools/geocode-report.csv
-python3 tools/geocode_grounds.py --contact you@example.com --write   # apply confident matches to clubs.json
-python3 tools/geocode_grounds.py --offline --write --accept 16,70    # also apply reviewed rows, from the cache
+python3 tools/geocode_grounds.py                                    # dry run, writes tools/geocode-report.csv
+python3 tools/geocode_grounds.py --write                            # apply confident matches to clubs.json
+python3 tools/geocode_grounds.py --offline --write --accept 16,70   # also apply reviewed rows, from the cache
 ```
 
 Confident matches (an OSM sports ground with a matching name, or an exact address point, close to the old pin) are applied. Street-only matches, name mismatches and far-away points are listed for review with an OSM link; apply them by club id with `--accept`, or street-only matches with `--include-street`.
 
-Follow the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/): the script sends at most one request per second, identifies itself with your `--contact` email and caches every answer in `tools/nominatim-cache.json`, so reruns send no requests. It is for small one-off runs, not for scheduled jobs or every deploy. Results are OpenStreetMap data (ODbL), so keep the OSM attribution on the map.
+Follow the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/): the script sends at most one request per second, identifies itself with a User-Agent that names the app and links this repository, and caches every answer in `tools/nominatim-cache.json`, so reruns send no requests. An email is optional: `--contact you@example.com` adds one so Nominatim's operators can reach you, which their API docs suggest for large numbers of requests. The email is not stored in the cache. The script is for small one-off runs, not for scheduled jobs or every deploy. Results are OpenStreetMap data (ODbL), so keep the OSM attribution on the map.
