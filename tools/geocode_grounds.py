@@ -13,12 +13,13 @@ and keeps the best answer:
   house   an exact address point or building                     -> applied
   street  only the street (common with "s/n" addresses)          -> applied with --include-street
 
-A match is held back for review when the ground's name doesn't match well or the
-point is far from the current pin. Review rows are listed in the report with an OSM
-link, and you can apply them by club id with --accept.
+A match is held back for review when the ground's name doesn't match well, the OSM
+place is clearly not a football ground (a swimming pool, a bullring, tennis courts...)
+or the point is far from the current pin. Review rows are listed in the report with an
+OSM link, and you can apply them by club id with --accept.
 
-Applied clubs get  precision: "geocoded"  and  coordinateSource: <OSM object link>,
-so the site can tell them apart from published stadium coordinates.
+Applied clubs become exact pins:  precision: "stadium"  and  coordinateSource: <OSM
+object link>, so the source link shows the pin came from OpenStreetMap.
 
 Nominatim usage policy: https://operations.osmfoundation.org/policies/nominatim/
   - at most 1 request per second, single thread (this script waits 1.1 s)
@@ -67,7 +68,13 @@ GENERIC = {
     "campo", "estadio", "municipal", "polideportivo", "complejo", "deportivo", "deportiva",
     "ciudad", "futbol", "de", "del", "la", "el", "los", "las", "y",
 }
-ABBREVIATIONS = [(r"\bAvda\.?\s", "Avenida "), (r"\bCtra\.?\s", "Carretera "), (r"\bC/\s*", "Calle ")]
+# Words in an OSM name that mean the place is some other kind of venue, even when OSM
+# tags it as a stadium or sports centre: 'Plaza de Toros La Caverina', 'Piscina municipal'
+NOT_FOOTBALL = {
+    "piscina", "piscinas", "toros", "tenis", "padel", "pabellon", "fronton", "golf",
+    "petanca", "skate", "baloncesto", "gimnasio",
+}
+ABBREVIATIONS =[(r"\bAvda\.?\s", "Avenida "), (r"\bCtra\.?\s", "Carretera "), (r"\bC/\s*", "Calle ")]
 
 
 # ---------- text and geometry helpers ----------
@@ -225,6 +232,8 @@ def judge(match: dict, max_km: float) -> list[str]:
         flags.append(f"far ({match['km']:.1f} km)")
     if match["kind"] == "ground" and match["score"] < 0.5:
         flags.append("name differs" if match["osm_name"] else "unnamed in OSM")
+    if tokens(match["osm_name"]) & NOT_FOOTBALL:
+        flags.append("not a football ground")
     if not match["osm"]:
         flags.append("no OSM id")
     return flags
@@ -272,7 +281,7 @@ def main() -> None:
         else:
             decision = "review"
         if decision == "apply" and args.write:
-            club.update(lat=match["lat"], lon=match["lon"], precision="geocoded", coordinateSource=match["osm"])
+            club.update(lat=match["lat"], lon=match["lon"], precision="stadium", coordinateSource=match["osm"])
             applied += 1
         m = match or {}
         rows.append({
