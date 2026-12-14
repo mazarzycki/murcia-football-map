@@ -103,6 +103,7 @@ textarea{min-height:72px;resize:vertical}
         <select id="f-precision">
           <option value="locality">Approximate locality</option>
           <option value="stadium">Published stadium coordinate</option>
+          <option value="geocoded">Ground found in OpenStreetMap</option>
         </select>
       </label>
       <label>Latitude<input id="f-lat" inputmode="decimal" required></label>
@@ -116,7 +117,7 @@ textarea{min-height:72px;resize:vertical}
       <label class="wide">Coordinate source<input id="f-coordinateSource" type="url" placeholder="https://"></label>
       <label class="wide">Map search link<input id="f-mapSearch" type="url" placeholder="https://"></label>
     </div>
-    <p class="msg warn" id="pinWarn" hidden>A stadium pin needs the page that published the coordinates. Use an approximate locality until that source is on record.</p>
+    <p class="msg warn" id="pinWarn" hidden>A stadium or OpenStreetMap pin needs its coordinate source: the page that published it, or the OSM link. Use an approximate locality until that source is on record.</p>
     <p class="msg error" id="formError" hidden></p>
     <div class="actions">
       <button type="submit" class="primary" id="save">Save club</button>
@@ -132,6 +133,8 @@ textarea{min-height:72px;resize:vertical}
 'use strict';
 const ORDER=['name','division','level','group','city','municipality','teamType','stadium','address','website','notes','competitionSource','supportingSource','addressSource','mapSearch','id','pinLocality','precision','coordinateSource','lat','lon'];
 const DRAFT='mfa-editor-draft';
+const PINS=['stadium','geocoded','locality'];
+const pinKind=v=>PINS.includes(v)?v:'locality';
 const KNOWN=['First team','Reserve B','Reserve C','Reserve D'];
 const $=id=>document.getElementById(id);
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -146,7 +149,7 @@ function normalize(c){
   out.id=Number(c.id);
   out.lat=Number(c.lat);
   out.lon=Number(c.lon);
-  out.precision=c.precision==='stadium'?'stadium':'locality';
+  out.precision=pinKind(c.precision);
   for(const k of ORDER) if(out[k]==='') out[k]=null;
   return out;
 }
@@ -173,7 +176,7 @@ function fillForm(c){
   $('f-stadium').value=c?.stadium||'';
   $('f-address').value=c?.address||'';
   $('f-website').value=c?.website||'';
-  $('f-precision').value=c?.precision==='stadium'?'stadium':'locality';
+  $('f-precision').value=pinKind(c?.precision);
   $('f-lat').value=c&&c.lat!=null&&c.lat!==''?c.lat:'';
   $('f-lon').value=c&&c.lon!=null&&c.lon!==''?c.lon:'';
   $('f-pinLocality').value=c?.pinLocality||'';
@@ -190,7 +193,7 @@ function fillForm(c){
   $('formError').hidden=true;
   formDirty=false;
 }
-function pinWarn(){$('pinWarn').hidden=!($('f-precision').value==='stadium'&&!$('f-coordinateSource').value.trim())}
+function pinWarn(){$('pinWarn').hidden=!($('f-precision').value!=='locality'&&!$('f-coordinateSource').value.trim())}
 function validUrl(v){if(!v)return true;try{const u=new URL(v);return u.protocol==='http:'||u.protocol==='https:'}catch{return false}}
 function collect(){
   const team=readTeam();
@@ -205,8 +208,8 @@ function collect(){
   else if(lat<-90||lat>90||lon<-180||lon>180) errors.push('Latitude or longitude is out of range.');
   const urls=[['Website',$('f-website').value],['Competition source',$('f-competitionSource').value],['Supporting source',$('f-supportingSource').value],['Address source',$('f-addressSource').value],['Coordinate source',$('f-coordinateSource').value],['Map search link',$('f-mapSearch').value]];
   for(const [label,value] of urls) if(value.trim()&&!validUrl(value.trim())) errors.push(`${label} must be an http or https link.`);
-  const precision=$('f-precision').value==='stadium'?'stadium':'locality';
-  if(precision==='stadium'&&!$('f-coordinateSource').value.trim()) errors.push('Add the coordinate source, or mark the pin as an approximate locality.');
+  const precision=pinKind($('f-precision').value);
+  if(precision!=='locality'&&!$('f-coordinateSource').value.trim()) errors.push('Add the coordinate source, or mark the pin as an approximate locality.');
   const id=Number($('f-id').value);
   if(!Number.isInteger(id)||id<1) errors.push('Id must be a positive whole number.');
   if(clubs.some(c=>c.id===id&&c.id!==selected)) errors.push('That id is already used.');
